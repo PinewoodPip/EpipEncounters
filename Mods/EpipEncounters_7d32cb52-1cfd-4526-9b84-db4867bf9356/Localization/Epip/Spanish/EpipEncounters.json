@@ -8,11 +8,35 @@
     },
     "h3bf7ae10g24e1g4f50gbc69g71a8b95b1a51": {
       "ReferenceText": "Animation Cancelling",
-      "TranslatedText": "Cancelar animaciones"
+      "TranslatedText": "Cancelar animación"
+    },
+    "hb909e1ceg8636g48afg8672g2acc5a1ce44e": {
+      "ReferenceText": "Animation Cancelling allows skill casts to end earlier by interrupting their animations after their effects execute, speeding up combat.",
+      "TranslatedText": "Cancelar animación permite que las habilidades se lancen más rápido al interrumpir sus animaciones después de que se ejecuten sus efectos, acelerando el combate."
     },
     "ha50d50eag4185g4e10g82fdg19548a304b32": {
       "ReferenceText": "Blacklisted Skills",
       "TranslatedText": "Animaciones permitidas"
+    },
+    "h4f7b80efgc4b8g43a5g9971gc7014c8c9a2c": {
+      "ReferenceText": "Cancel NPC animations",
+      "TranslatedText": "Cancelar las animaciones de los PNJs"
+    },
+    "hbcafdc0cg81b6g4dd9g853fga0b42f636c1c": {
+      "ReferenceText": "Cancel attack animations",
+      "TranslatedText": "Cancelar las animaciones de ataque"
+    },
+    "h0a1e975egaf04g414cg9be0g559112d5284d": {
+      "ReferenceText": "Cancel skill animations",
+      "TranslatedText": "Cancelar las animaciones de las habilidades"
+    },
+    "h1c66019dgac33g49f4g8c11gbbfe9d4dbf61": {
+      "ReferenceText": "If enabled, attack animations will be cancelled once all of their hits and projectiles have fired, allowing you to perform consecutive actions quicker.",
+      "TranslatedText": "Si está habilitado, las animaciones de ataque se cancelarán en el momento en el que se lancen todos los proyectiles, permitiéndote enlazar acciones de manera más rápida."
+    },
+    "h012184d6g4d40g4ad7g890bg5f9bad080a77": {
+      "ReferenceText": "If enabled, skill and attack animations of NPCs will be cancelled after their effects execute.",
+      "TranslatedText": "Si está habilitado, las animaciones de ataque y de las habilidades de los PNJs se cancelarán después de que se ejecuten sus efectos."
     },
     "h8277c4cdg8990g406fga0b5gef3f0d386620": {
       "ReferenceText": "If enabled, the animation for picking up items through their world tooltip will be cancelled, allowing multiple items to be picked up faster.",
@@ -26,17 +50,441 @@
       "ReferenceText": "Speed up world tooltip item pick-ups",
       "TranslatedText": "Acelera la recogida de objetos mediante descripciones emergentes en el mundo."
     },
+    "ha9ce71a4g7cd4g4099g8017g025c472ef4e6": {
+      "ReferenceText": "%d Free Moves Left",
+      "TranslatedText": "%d Movimientos sin coste restantes"
+    },
+    "h91bfdf8fg7b3bg44a7g83a4g488252d774b8": {
+      "ReferenceText": "%d Moves",
+      "TranslatedText": "%d Movimientos"
+    },
+    "h9692b408ge89fg4f6cgb5d6gc0554e9fdd0c": {
+      "ReferenceText": "%d Moves Left",
+      "TranslatedText": "%d Movimientos restantes"
+    },
+    "ha3b2f0f0g7d77g4ce6ga6ffgeff2650f143d": {
+      "ReferenceText": "%d Seconds",
+      "TranslatedText": "%d Segundos"
+    },
+    "h0d904d22g8e9ag4450gaf2dg8236ba3b865a": {
+      "ReferenceText": "%d. %s pts",
+      "TranslatedText": "%d. %s pts"
+    },
+    "h821e09e9g5519g4d22ga658g6e10710444c1": {
+      "ReferenceText": "%s Mode - %s pts",
+      "TranslatedText": "%s Modo - %s pts"
+    },
+    "hdc4fb40cgce17g4d19g836bga575f703a664": {
+      "ReferenceText": "A gem has enraged!",
+      "TranslatedText": "¡Una gema ha enfurecido!"
+    },
+    "hbbdd964eg4621g4e0cg8cc0g1c6b79bcc663": {
+      "ReferenceText": "A stoppable force is no match for the immovable Epipe...",
+      "TranslatedText": "Una fuerza parable no es rival para el Epipe inamovible..."
+    },
+    "hc90726c1g9788g4d1ag8f28g8fc7ea3d265e": {
+      "ReferenceText": "Accomplished %s",
+      "TranslatedText": "%s Consumado/a"
+    },
+    "hb54abc37gfadeg4ac4gbeccgaf652d4bf6e3": {
+      "ReferenceText": "Adds MMO-style raid mechanics.<br>If enabled, gems with MMO enrage timers will periodically appear with increasing frequency; if left unmatched, they will bring a fair and balanced instant game over.<br>Higher raid difficulty levels increase spawn frequency.",
+      "TranslatedText": "Añade mecánicas de asalto como las de los MMO.<br>Si está habilitado, aparecerán periódicamente gemas con temporizadores para el enfurecimiento de manera cada vez más frecuente; si las ignoras durante demasiado tiempo, causarán que, de manera totalmente justa y equilibrada, finalice de la partida instantáneamente.<br>En los niveles altos de dificultad de los asaltos, las apariciones son más frecuentes. "
+    },
+    "h27fa4327g7bc0g447dgae1ag4a014babd621": {
+      "ReferenceText": "Adept %s",
+      "TranslatedText": "%s Adepto/a"
+    },
+    "h585fa6e9gdc3ag40deg97f8gf68df49288fd": {
+      "ReferenceText": "All hope was lost, I guess.",
+      "TranslatedText": "Supongo que ya no queda esperanza..."
+    },
     "h1d6b6292gf30ag4f40ga602g556b3278bda4": {
       "ReferenceText": "Anniversary Edition",
       "TranslatedText": "Edición de Aniversario"
+    },
+    "h2e105e1fg2dcbg47ebgab42gd605bbd2f3cf": {
+      "ReferenceText": "Applies a limit the amount of moves you can make. If >0, the game will end after making the specified amount of valid moves.",
+      "TranslatedText": "Limita la cantidad de movimientos que puedes realizar. Si >0, el juego terminará tras realizar la cantidad de movimientos especificada."
+    },
+    "ha6259170g2afdg4323gaf0ag1ab3c1fbb152": {
+      "ReferenceText": "Applies a time limit in seconds. If >0, the game will end when time runs out.<br>The timer starts ticking after your first move.",
+      "TranslatedText": "Establece un límite temporal en segundos. Si >0, el juego terminará cuando el tiempo se acabe.<br>El temporizador arrancará tras tu primer movimiento."
+    },
+    "h1ea47b3bgfdbbg428bg8c9eg7433598e76d2": {
+      "ReferenceText": "Apprentice %s",
+      "TranslatedText": "Aprendiz de %s"
+    },
+    "h9dd675a4g1a67g42b9gb738g90968d178a89": {
+      "ReferenceText": "Arch-%s",
+      "TranslatedText": "Archi-%s"
+    },
+    "h9110437dg4b59g460cg8b4aga436971e86c2": {
+      "ReferenceText": "Are you sure you want to forfeit the current game?<br>Your efforts will be considered.",
+      "TranslatedText": "¿Seguro que deseas abandonar la partida actual?<br>Se tendrán en cuenta tus esfuerzos."
+    },
+    "h9f5438ffg5024g4264gaaa2gef122c54e518": {
+      "ReferenceText": "Are you sure you want to start a new game?",
+      "TranslatedText": "¿Seguro que deseas empezar una partida nueva?"
+    },
+    "ha7f77984g9a3eg41f8g8092g51770524a786": {
+      "ReferenceText": "Average %s",
+      "TranslatedText": "%s Promedio "
+    },
+    "h4f32f5d3g1149g4401gadc5g056b31b49f87": {
+      "ReferenceText": "Bedazzle",
+      "TranslatedText": "Bedazzle"
+    },
+    "h833e3d98g6e6bg4cfag9c23g1bcd1c8e9de1": {
+      "ReferenceText": "Bedazzled",
+      "TranslatedText": "Bedazzled"
+    },
+    "hd58e1335gb503g49abg9c68g413cf2118d20": {
+      "ReferenceText": "Bedazzled Classic",
+      "TranslatedText": "Bedazzled Clásico"
+    },
+    "hc940bf3fg8e22g4dbfg8b54g22a2b44e26ae": {
+      "ReferenceText": "Bedazzler",
+      "TranslatedText": "Bedazzlista"
+    },
+    "ha911f9feg355fg433dg90f5gdb5601d3fbc7": {
+      "ReferenceText": "Bedazzling %s",
+      "TranslatedText": "%s Bedazzleante"
+    },
+    "h2d75368egf465g4657g894agcbe56da331ae": {
+      "ReferenceText": "Callisto Anomalies Built",
+      "TranslatedText": "Anomalías de Calisto formadas"
+    },
+    "hd9bab9d3gf36ag4da5ga272gdaedd5d48e87": {
+      "ReferenceText": "Casual Raid",
+      "TranslatedText": "Asalto casual"
+    },
+    "h0fef09d8gaaabg4e34g9082g9a7be5bf02e4": {
+      "ReferenceText": "Cement Mixing",
+      "TranslatedText": "Mezcla de cemento"
     },
     "h40000864gc468g40a3g92d2g6f50c437f596": {
       "ReferenceText": "Classic",
       "TranslatedText": "Clásico"
     },
+    "hb12932bag7252g4866ga6d3g5a2c55fadaef": {
+      "ReferenceText": "Congratulations, you have been promoted to the title of<br>%s!",
+      "TranslatedText": "¡Enhorabuena, te han ascendido al puesto de<br>%s!"
+    },
+    "hd4217716gdedbg405ag8c48g01d70222be7d": {
+      "ReferenceText": "Considerable Cement Load",
+      "TranslatedText": "Carga considerable de cemento"
+    },
+    "h4b8d86eegf633g43cagb13ag375c003b00f2": {
+      "ReferenceText": "Considerable Load",
+      "TranslatedText": "Carga considerable"
+    },
+    "h418fa4efgf2b8g4400ga1a0ga84be204d6fc": {
+      "ReferenceText": "Credible %s",
+      "TranslatedText": "%s Fiable"
+    },
+    "ha82bd61egdb9dg46f7gb7c9gb2aecf18677a": {
+      "ReferenceText": "Dazzling %s",
+      "TranslatedText": "%s Deslumbrante"
+    },
+    "h79eeb20cg10b4g4b59ga41dg4e94623fd506": {
+      "ReferenceText": "Determines the base rules of the game and default modifier settings.<br><br>- Classic: swap adjacent gems to create matches. The original experience.<br>- Twimst've: rotate groups of 2x2 gems to create matches. The washing machine experience.",
+      "TranslatedText": "Determina las reglas base del juego y la configuración por defecto de sus modificadores.<br><br>- Clásico: intercambia gemas adyacentes para crear combinaciones. La experiencia original.<br>- Twimst've: rota grupos de 2x2 gemas para crear combinaciones. La experiencia centrifugada."
+    },
+    "hfa908156ge7ebg4271g97a0g8471db9059d2": {
+      "ReferenceText": "Divine %s",
+      "TranslatedText": "%s Divino/a"
+    },
+    "h889783a6g2c7bg4074g9ceegcd7fb602685b": {
+      "ReferenceText": "EZ Raid",
+      "TranslatedText": "Asalto facilito"
+    },
+    "hb194f8bag62cfg4f99g81c0g0577f33f6e80": {
+      "ReferenceText": "Elo",
+      "TranslatedText": "Elo"
+    },
+    "h5cbe0b4cg9bb1g460cgbe55g29afa05fc9ba": {
+      "ReferenceText": "Elo Rank Up",
+      "TranslatedText": "Subida de rango Elo"
+    },
+    "hfedcafbag2790g4030gb228g09f5502b6337": {
+      "ReferenceText": "Elo Rating",
+      "TranslatedText": "Puntuación Elo"
+    },
+    "h6af47672g5722g45fagadf2g2da5380da7c3": {
+      "ReferenceText": "Endgame Raid",
+      "TranslatedText": "Asalto definitivo"
+    },
+    "h14fb8c1cgda0bg4997g95b4g7edaafebf51e": {
+      "ReferenceText": "Epic %s",
+      "TranslatedText": "%s Épico/a"
+    },
+    "h11a46b2cg0d46g47c2gbd3dg4c0d806a9fbc": {
+      "ReferenceText": "Epipes Dismissed",
+      "TranslatedText": "Epipes descartados"
+    },
+    "h19f37490gc721g4858g8531g33abd050c096": {
+      "ReferenceText": "Expert %s",
+      "TranslatedText": "%s Experto/a"
+    },
+    "h6342f6feg2beeg4b35g9f3bg3bbfe3a67077": {
+      "ReferenceText": "Extraordinary %s",
+      "TranslatedText": "%s Extraordinario/a"
+    },
+    "h26fff604g31f2g47a4g910fgd728e411c33b": {
+      "ReferenceText": "Fabulous %s",
+      "TranslatedText": "%s Fabuloso/a"
+    },
     "hc514c6a1g4fccg4d58g8d43g95ab5885182a": {
       "ReferenceText": "Game Mode",
       "TranslatedText": "Modo de juego"
+    },
+    "h3166017ag50b9g4943g8ae9g5335c23c58e4": {
+      "ReferenceText": "Game Over",
+      "TranslatedText": "Fin de la partida"
+    },
+    "h36a5d25eg38dfg4158g81aeg082f714d1622": {
+      "ReferenceText": "Games Played",
+      "TranslatedText": "Partidas jugadas"
+    },
+    "hc6114597gda86g4a38g9e44gf4636b9cea00": {
+      "ReferenceText": "Gems Matched",
+      "TranslatedText": "Gemas combinadas"
+    },
+    "h0047eaa9g9d43g4dcfgacebge26f278a3599": {
+      "ReferenceText": "Giant Runes Crafted",
+      "TranslatedText": "Runas gigantes fabricadas"
+    },
+    "hc158949eg6a66g4e1cga473g9a6c8295132f": {
+      "ReferenceText": "Give Up",
+      "TranslatedText": "Rendirse"
+    },
+    "hed4b5958g677eg42e7g83e6gae38ed9451ba": {
+      "ReferenceText": "Godly %s",
+      "TranslatedText": "Deidad %s"
+    },
+    "h52bebfadg9b68g4680ga6c1g4760f73dc364": {
+      "ReferenceText": "Grandmaster %s",
+      "TranslatedText": "Gran Maestro/a %s"
+    },
+    "ha00f1eb9g8cfdg490egbdd1gcfc604a3d580": {
+      "ReferenceText": "Great %s",
+      "TranslatedText": "Gran %s"
+    },
+    "ha1afe7c2g4d97g43b6g823eg03bf25788dbd": {
+      "ReferenceText": "High-Score",
+      "TranslatedText": "Puntuación máxima"
+    },
+    "he49de766g758eg4360g8000g0a8e5eb1885a": {
+      "ReferenceText": "High-Scores",
+      "TranslatedText": "Mejores puntuaciones"
+    },
+    "hf621376fgd817g496bgb0cag7a131111c044": {
+      "ReferenceText": "Holy %s",
+      "TranslatedText": "%s Bendito/a"
+    },
+    "h1d60df09gccf3g48ccg9f74g5ac1b7ca5272": {
+      "ReferenceText": "Huge Cement Load",
+      "TranslatedText": "Gran carga de cemento"
+    },
+    "h37022247gea5fg479dg81dag3e5f5532f915": {
+      "ReferenceText": "Huge Load",
+      "TranslatedText": "Gran carga"
+    },
+    "ha05efa1agb975g4152g818egbbbdcc962ed3": {
+      "ReferenceText": "Hyena Hunger",
+      "TranslatedText": "Hambre de hiena"
+    },
+    "hf513cfa6g3cf1g4902gb10eg84722e3a18bf": {
+      "ReferenceText": "If enabled, \"Epipes\" will occasionally spawn to urge you to reconnect with reality.<br>Epipes are immovable objects, but may be destroyed with the unstoppable force of rune explosions.<br>Doing so will grant additional points and soothe all Enraged Gems on the board.",
+      "TranslatedText": "Si está habilitado, los \"epipes\" aparecerán ocasionalmente para alentarte a reconectar con la realidad.<br>Los epipes son objetos inamovibles, pero se pueden destruir."
+    },
+    "h4a69c351g2ebdg451fgb8dfg6aef67fcc167": {
+      "ReferenceText": "If enabled, gems with MMO enrage timers will spawn with increasing frequency. If left unmatched, they will bring a fair and balanced instant game over.",
+      "TranslatedText": "Si está habilitado, las gemas con temporizadores de MMO para el enfurecimiento aparecerán de manera cada vez más frecuente. Si las ignoras durante demasiado tiempo, causarán que, de manera totalmente justa y equilibrada, finalice de la partida instantáneamente."
+    },
+    "h0680d093g65e0g46c0gbb33g1834d0cee055": {
+      "ReferenceText": "If enabled, you become a ferocious hungry hyena on the hunt for otherwise-impossible eldritch 2x2 matches, defying all expectations.",
+      "TranslatedText": "Si está habilitado, te conviertes en una feroz hiena hambrienta que, desafiando todas las expectativas, sale a la caza de combinaciones eldritch 2x2 normalmente imposibles de conseguir."
+    },
+    "h44749c67gc042g49d5g8ef0ge38ab1f3aa57": {
+      "ReferenceText": "Imaginary %s",
+      "TranslatedText": "%s Imaginario/a"
+    },
+    "h353ac651g4564g4893gacdagfcba54e20f00": {
+      "ReferenceText": "Incredible %s",
+      "TranslatedText": "%s Increíble"
+    },
+    "hd991a4bdg93c3g4620gaba4gf5cab79b70b3": {
+      "ReferenceText": "Large Runes Crafted",
+      "TranslatedText": "Runas grandes fabricadas"
+    },
+    "h86d629d5g2c07g4af2g826cge4db3379af36": {
+      "ReferenceText": "Legendary %s",
+      "TranslatedText": "%s Legendario/a"
+    },
+    "h420b1379g979dg4509gb07eg6f1be47aace9": {
+      "ReferenceText": "Master %s",
+      "TranslatedText": "Maestro/a %s"
+    },
+    "hb6b35565g099eg426cga87cg3459ca975b10": {
+      "ReferenceText": "Match gems by rotating groups of 2x2 gems.",
+      "TranslatedText": "Crea combinaciones de gemas rotando grupos de 2x2."
+    },
+    "hc076bb5dgc710g4bcagab45g7340fc67096e": {
+      "ReferenceText": "Match gems by swapping adjacent ones around.",
+      "TranslatedText": "Crea combinaciones de gemas intercambiando gemas adyacentes."
+    },
+    "h098ad5cbg18a5g43d2g98feg7d3385daf7eb": {
+      "ReferenceText": "Mild Cement Load",
+      "TranslatedText": "Carga ligera de cemento"
+    },
+    "hd2814793gdb4ag4ab1gb8b5g8bf25a06d5bb": {
+      "ReferenceText": "Mild Load",
+      "TranslatedText": "Carga ligera"
+    },
+    "h10cca036g0467g4d94g98acg704e38548857": {
+      "ReferenceText": "Moves Limit",
+      "TranslatedText": "Límite de movimientos"
+    },
+    "hf254ab01gbb16g4c83ga1e5gc415eaef1acf": {
+      "ReferenceText": "New high-score! %s points",
+      "TranslatedText": "¡Nueva puntuación máxima! %s puntos"
+    },
+    "h1b460fc0ge72dg4879g9886g1dc640a782cb": {
+      "ReferenceText": "No more valid moves on the board!",
+      "TranslatedText": "¡No quedan movimientos válidos en el tablero!"
+    },
+    "h828b925fg74e3g4ef5g83ecgc3577fd1e8df": {
+      "ReferenceText": "No scores yet!",
+      "TranslatedText": "¡No hay ninguna puntuación todavía!"
+    },
+    "h9f8077a1g40cdg4f79g9a88g884d12477854": {
+      "ReferenceText": "Noob %s",
+      "TranslatedText": "%s Novato/a"
+    },
+    "h4767944eg778dg4b51ga155gcacd107ac3cb": {
+      "ReferenceText": "Novice %s",
+      "TranslatedText": "%s Principiante"
+    },
+    "hb9601150gb5e9g4d40gbe6bg114ee9d8dd3a": {
+      "ReferenceText": "Otherwordly %s",
+      "TranslatedText": "%s Sobrenatural"
+    },
+    "h8560e895g53e8g4d27ga598gbbcc914ccedb": {
+      "ReferenceText": "Out of moves!",
+      "TranslatedText": "¡No te quedan movimientos!"
+    },
+    "hdc05bac2g07bfg41d7g87c9g53b042ca6bd6": {
+      "ReferenceText": "Pretentious %s",
+      "TranslatedText": "%s Pretencioso/a"
+    },
+    "hd0e7acccge5acg47b5gbb4cg304caa1dbbce": {
+      "ReferenceText": "Raid (%sx Intensity)",
+      "TranslatedText": "Asalto (%sx de intensidad)"
+    },
+    "h998ff515gc80ag4cb4g9753ga5c426acb4d4": {
+      "ReferenceText": "Raid Failed!",
+      "TranslatedText": "Asalto fallido"
+    },
+    "hc65f56cegc174g497eg8cd3g868daf684df1": {
+      "ReferenceText": "Raid Mechanics",
+      "TranslatedText": "Mecánicas de asalto"
+    },
+    "hde82ec74g19fcg4737g90b8g4b2ab8dd10ad": {
+      "ReferenceText": "Raid Mechanics",
+      "TranslatedText": "Mecánicas de asalto"
+    },
+    "hec5855cagb4eag40aagbeb8g060e965607b3": {
+      "ReferenceText": "Rank %d: %s",
+      "TranslatedText": "Rango %d: %s"
+    },
+    "heb0a888eg83ebg43f2g8302gfd2c397dcd92": {
+      "ReferenceText": "Represents your relative Bedazzle skill. All scores set increase your Elo, and certain Elo milestones will grant you noble titles to reflect your expertise.",
+      "TranslatedText": "Representa tu habilidad relativa en el Bedazzle. Todas las puntuaciones obtenidas incrementan tus puntos Elo, y alcanzar ciertos hitos en la escala Elo te proporcionará títulos nobiliarios para reflejar tu pericia."
+    },
+    "h4bc543cag5f19g4e91gbb76gc3a18177874b": {
+      "ReferenceText": "Score             %s\nHigh-Score %s",
+      "TranslatedText": "Puntuación             %s\nPuntuación máxima %s"
+    },
+    "h28eeeac8g5a97g4e9eg8ba9ge110c4bc94cb": {
+      "ReferenceText": "Small Runes Crafted",
+      "TranslatedText": "Runas pequeñas fabricadas"
+    },
+    "hda128ee6g3312g4d8bgb6fegc4435a1dc338": {
+      "ReferenceText": "The Epipe is perfectly fine where it is.",
+      "TranslatedText": "El epipe está estupendo tal y como está."
+    },
+    "hf089a8e7g1b24g443egbdcag619693e44ea7": {
+      "ReferenceText": "The Epipe is too heavy. Concrete-heavy, to be precise.",
+      "TranslatedText": "El epipe pesa demasiado. Tanto como el cemento, para ser precisos."
+    },
+    "h29b8c5e5gfaffg40b2gaa69ge89801e57fcc": {
+      "ReferenceText": "The Epipe refuses to be touched!",
+      "TranslatedText": "¡El epipe se niega a que lo toquen!"
+    },
+    "he8f917c8g97fag44e2g9e7ag38bd6d8ac1a5": {
+      "ReferenceText": "Time Limit",
+      "TranslatedText": "Tiempo límite"
+    },
+    "h243c4e8fg02cag48e2ga5f0g4a39d365d481": {
+      "ReferenceText": "Time's up!",
+      "TranslatedText": "¡Se acabó el tiempo!"
+    },
+    "hbe6b58a7g2b97g4816gada4g057016101c9b": {
+      "ReferenceText": "Total Elo Rating: %d",
+      "TranslatedText": "Puntuación Elo total: %s"
+    },
+    "heae3a7f9gcec8g46a0gae70g53dee327a8bb": {
+      "ReferenceText": "Total Playtime",
+      "TranslatedText": "Tiempo total de juego"
+    },
+    "h641b81cbgffb5g4b0bg83e3g3903d2c193bd": {
+      "ReferenceText": "Total amount of Epipes vanquished.",
+      "TranslatedText": "Cantidad total de epipes desterrados."
+    },
+    "h45f1bbb1g6898g4b09gae35g11aa27a1f58c": {
+      "ReferenceText": "Total amount of games finished.",
+      "TranslatedText": "Cantidad total de juegos terminados."
+    },
+    "hbfa26979g030ag43e2g8d4bg868d43239676": {
+      "ReferenceText": "Total amount of gems matched.",
+      "TranslatedText": "Cantidad total de combinaciones de gemas."
+    },
+    "h27d08f20gb7b7g43a2g80a7g5eb2e6785099": {
+      "ReferenceText": "Total amount of giant runes crafted from matching gems in a \"L\" or \"T\" shape.",
+      "TranslatedText": "Cantidad total de gemas gigantes fabricadas combinando gemas en grupos con forma de \"L\" o de \"T\"."
+    },
+    "h08bc074cg4665g4024g921fg7075b92fcc4e": {
+      "ReferenceText": "Total amount of large runes crafted from matching 6 gems in line.",
+      "TranslatedText": "Cantidad total de runas grandes fabricadas combinando 6 gemas en línea."
+    },
+    "h141b2d75gb02bg4397g9780g8326334ae9ed": {
+      "ReferenceText": "Total amount of small runes crafted from matching 4 gems in a line.",
+      "TranslatedText": "Cantidad total de runas pequeñas fabricadas combinando 4 gemas en línea."
+    },
+    "hc32ad589g11a4g4400g904ega5c3faba99a6": {
+      "ReferenceText": "Total amount of unbuildable objects built from matching 5 gems in a line.",
+      "TranslatedText": "Cantidad total de objetos no fabricables fabricados combinando 5 gemas en línea."
+    },
+    "hce78dedcgd0a5g459fgae07gba839cb5b63a": {
+      "ReferenceText": "Total time spent playing, in mm:ss format.",
+      "TranslatedText": "Tiempo total jugado, en formato mm:ss."
+    },
+    "h3a62400bg5fccg488agbc25ge3f4990d857a": {
+      "ReferenceText": "Twimst've",
+      "TranslatedText": "Twimst've"
+    },
+    "h71d8e853ga10ag4c60g93a8g5489dedffdc4": {
+      "ReferenceText": "Unimaginable %s",
+      "TranslatedText": "%s Inimaginable"
+    },
+    "h0a0a9c19gac3fg41c0g9c3ag9ee43c846b7e": {
+      "ReferenceText": "You shall not move the Epipe!",
+      "TranslatedText": "¡No puedes mover el epipe!"
+    },
+    "h334fa434gca71g4723g864bg55c79e5f08b4": {
+      "ReferenceText": "Angle Value %s",
+      "TranslatedText": "Ángulo"
     },
     "h54d9066eg87bdg439fg92f9g7027970af6ca": {
       "ReferenceText": "Camera",
@@ -45,6 +493,14 @@
     "h3c77115cga69dg4c67g880bgd314b8072f7c": {
       "ReferenceText": "Camera Angles",
       "TranslatedText": "Ángulos de cámara"
+    },
+    "he046b554gc9f0g467dg8496g161c51d24b5f": {
+      "ReferenceText": "Combat Camera",
+      "TranslatedText": "Cámara de combate"
+    },
+    "h8a409ad5gfe18g4736g9f65gfbb6ce1f8513": {
+      "ReferenceText": "Controller Camera",
+      "TranslatedText": "Cámara manual"
     },
     "hec25a517g9521g47e3g8f74gfa658861a320": {
       "ReferenceText": "Controls the FOV of the camera. Low/high values may cause issues with dynamic shadows.<br>Default is 45.",
@@ -81,6 +537,10 @@
     "hb5f81ce7g26cfg4e30gb9ddg1ccf51f78fcd": {
       "ReferenceText": "Controls the minimum distance the camera can zoom in while using the tactical view.<br>Default is 6.",
       "TranslatedText": "Controla la distancia mínima a la que la cámara puede acercarse al usar la vista táctica.<br>El valor predeterminado es 6."
+    },
+    "h3b641590gbf77g4000g83b2gbe2ecedb6219": {
+      "ReferenceText": "Customize the camera's angles, zoom distances and behaviour.",
+      "TranslatedText": "Personaliza el comportamiento y ángulos de la cámara, y la distancia del zoom."
     },
     "h265f89a4g9e80g420egb7adgd27aced5697b": {
       "ReferenceText": "Field of View",
@@ -130,6 +590,10 @@
       "ReferenceText": "Preserve zoom level in dialogues",
       "TranslatedText": "Preservar nivel de zoom en diálogos"
     },
+    "h17e23748gdcb0g4555g817bga83ec3f3176d": {
+      "ReferenceText": "Regular Camera",
+      "TranslatedText": "Cámara normal"
+    },
     "h3ddc3759g3f70g4ac5g9401g76ced6258d7a": {
       "ReferenceText": "Reset to defaults",
       "TranslatedText": "Restablecer por defecto"
@@ -137,6 +601,38 @@
     "h24797af2gde0ag48cdgb741gec2049e1c631": {
       "ReferenceText": "Restores the angle settings to default values.",
       "TranslatedText": "Restaura la configuración de ángulo a los valores predeterminados."
+    },
+    "h9dae206fg1544g488agbbcdg173edc63773a": {
+      "ReferenceText": "Tactical Camera",
+      "TranslatedText": "Cámara táctica"
+    },
+    "hf1a464a4g4d51g4e6fg9af7g484197b1daf0": {
+      "ReferenceText": "Zoomed In Angle",
+      "TranslatedText": "Ángulo de cámara cercana"
+    },
+    "h7af499c7g872ag4c68gaf53g67561291f807": {
+      "ReferenceText": "Zoomed Out Angle",
+      "TranslatedText": "Ángulo de cámara lejana"
+    },
+    "h782c3c33g9b20g461cg9893g8ec4eb2d36b1": {
+      "ReferenceText": "Message Sound",
+      "TranslatedText": "Tono de mensaje"
+    },
+    "hb19e37acgd289g4ba3gb79ega89bab6ff0cc": {
+      "ReferenceText": "Plays a sound effect when a message is received, so as to make it easier to notice.",
+      "TranslatedText": "Reproduce un efecto de sonido cuando recibes un mensaje, para que sea más fácil reparar en él."
+    },
+    "hc716b8ecg48f5g4339g97a0g5a67c7beccc8": {
+      "ReferenceText": "Sound 1 (Click)",
+      "TranslatedText": "Tono 1 (Click)"
+    },
+    "h49230cc3g7479g4139gb8e7ga5b6977f1149": {
+      "ReferenceText": "Sound 2 (High-pitched click)",
+      "TranslatedText": "Tono 2 (Click agudo)"
+    },
+    "h7bad9beeg9f1ag45e1gaa33gf655c350e702": {
+      "ReferenceText": "Sound 3 (Synth)",
+      "TranslatedText": "Tono 3 (Sintetizador)"
     },
     "h1900a04ag7611g4d34g8975g89a0dac84c56": {
       "ReferenceText": "Displays all Epic Encounters Artifacts.",
@@ -154,13 +650,169 @@
       "ReferenceText": "Open Codex",
       "TranslatedText": "Abrir códice"
     },
+    "he5fd06c2gba4dg4ec0g9c66gc6d0847cc6d9": {
+      "ReferenceText": "By Cursor",
+      "TranslatedText": "Junto al cursor"
+    },
+    "hcf8d7869gc200g463bgb0dbg81c686990462": {
+      "ReferenceText": "Determines the position of skill tooltips within the UI.",
+      "TranslatedText": "Determina la posición de la información emergente de las habilidades en la interfaz."
+    },
+    "h5e83b5f4g33f8g45e6ga968gecd0cad8d465": {
+      "ReferenceText": "Has Skillbook",
+      "TranslatedText": "Tiene el Libro de habilidades"
+    },
+    "he6042694g235ag4c68gbcccgb1a4769ae7bd": {
+      "ReferenceText": "No Skillbook",
+      "TranslatedText": "No tiene el Libro de habilidades"
+    },
+    "hf2fe60ffgd37bg4808g9f2dgad70b0ccffdd": {
+      "ReferenceText": "On Left Side",
+      "TranslatedText": "Al lado izquierdo"
+    },
+    "h7eaa3d1dg94a2g4136g969dg1ba9f6796fca": {
+      "ReferenceText": "Show Learnt",
+      "TranslatedText": "Mostrar las aprendidas"
+    },
+    "hb1aa6659g9385g4966g9b9fga77082927a94": {
+      "ReferenceText": "Show Memorized",
+      "TranslatedText": "Mostrar las memorizadas"
+    },
+    "h254f04a8gbaceg4970g97bdga522f285b929": {
+      "ReferenceText": "Show Not Learnt",
+      "TranslatedText": "Mostrar las no aprendidas"
+    },
+    "ha5ab3810g9aa9g4168g89fdgbfd0ee2c4c01": {
+      "ReferenceText": "Shows skills available to players.",
+      "TranslatedText": "Muestra las habilidades que los jugadores tienen disponibles."
+    },
+    "he415fd76g51bfg4b25g955cg59c3165c73ba": {
+      "ReferenceText": "Skillbook",
+      "TranslatedText": "Libro de habilidades"
+    },
+    "h62429127g04c8g406fga3cag4a440c430c2f": {
+      "ReferenceText": "%s has the statuses: %s",
+      "TranslatedText": "%s tiene los estados: %s"
+    },
+    "h5fa98726g2c12g453fg80afg6d315b23be7c": {
+      "ReferenceText": "%s no longer has the statuses: %s",
+      "TranslatedText": "%s ya no tiene los estados: %s"
+    },
+    "hbb7f4c8bgf1a1g4b2bg8e6fgc6e2e4e2d3e4": {
+      "ReferenceText": "%s reaction charges remaining: %s",
+      "TranslatedText": "%s cargas de reacción restantes: %s"
+    },
+    "h3f5d8c2agb9e1g4a74g8d3bgf7c2e5a4b8d1": {
+      "ReferenceText": "AP Preservation",
+      "TranslatedText": "Conservación de PAs"
+    },
+    "hda7841f9g592eg4108g8136g0e7ea70d894b": {
+      "ReferenceText": "Absorbed Damage",
+      "TranslatedText": "Daños absorbido"
+    },
+    "h6f3a9d1bg8c7eg4b52ga9d3ge7c1f4b2a8d6": {
+      "ReferenceText": "Critical Hits & Dodges",
+      "TranslatedText": "Golpes críticos y esquivas"
+    },
+    "hc46f275cg7773g41cbg97b0ge06ca77197e3": {
+      "ReferenceText": "Deaths",
+      "TranslatedText": "Muertes"
+    },
+    "h68096433g8e54g4a81g9894g4be5096d2cdc": {
+      "ReferenceText": "Feature Not Enabled",
+      "TranslatedText": "Función desactivada"
+    },
+    "h7a4b9e2fg1d6cg4895ga2f7gd5e3c8b1a4f9": {
+      "ReferenceText": "Generic/Scripted",
+      "TranslatedText": "Genérico/Programado"
+    },
+    "h1c9e3b7dga5f2g4d18g8e7cgf2a6d4c1b9e3": {
+      "ReferenceText": "Reaction Charges",
+      "TranslatedText": "Cargas de reacción"
+    },
+    "h2d7f4a9egb1c8g4e47g9a6dgc3f8e1b5d2a7": {
+      "ReferenceText": "Source Gen/Infuse",
+      "TranslatedText": "Generar/Imbuir Fuente"
+    },
+    "h3f4e1c2bgf4edg4b8bg9f5fg2d3e1e2f6b2a": {
+      "ReferenceText": "Source Infusion cleared",
+      "TranslatedText": "Infusión de Fuente disipada"
+    },
+    "h6d73a6cbg2e37g406dg8059gf047e7bcbaf1": {
+      "ReferenceText": "Source Infusion: %s",
+      "TranslatedText": "Infusión de Fuente: %s"
+    },
+    "hfc2baeaeg3443g491cg97e4g895a23400f2d": {
+      "ReferenceText": "Welcome to the combat log. Right-click to access filters.",
+      "TranslatedText": "Te damos la bienvenida al registro de combate. Haz click derecho para acceder a los filtros."
+    },
+    "hc3d4397fgb1ffg4cd2g8e3bg52b67ec37424": {
+      "ReferenceText": "You must enable \"Improved Combat Log\" in the options menu and reload the savefile to use custom filters.",
+      "TranslatedText": "Debes activar el \"Registro de combate mejorado\" en el menú de opciones y recargar el archivo de guardado para utilizar filtros personalizados."
+    },
+    "hf09d887cgd6bbg43e9g9947g7bbbcb4f661f": {
+      "ReferenceText": "from %s hits",
+      "TranslatedText": "de %s golpes"
+    },
+    "h0095bd8ag2e26g4cc3gb6e0gb86d38e65b3a": {
+      "ReferenceText": "reaction charges remaining: %s",
+      "TranslatedText": "Cargas de reacción restantes: %s"
+    },
+    "hbfa93b2eg8fa6g4e2fgb241gc64e7c4708ec": {
+      "ReferenceText": "———— Filters ————",
+      "TranslatedText": "———— Filtros ————"
+    },
     "h4b557dbeg4eefg4284gba11gef2cf523830f": {
       "ReferenceText": "AP",
       "TranslatedText": "PA"
     },
+    "h8069d8d4gbc27g47a0ga413g3c90f7b3a9ea": {
+      "ReferenceText": "Abeyance",
+      "TranslatedText": "Aplazamiento"
+    },
+    "h5025c292g5fd8g46fegac5bgee45a7acc134": {
+      "ReferenceText": "Ability School",
+      "TranslatedText": "Escuela de habilidad"
+    },
+    "h9a503fe9g2698g45f2ga8begf055a5f0eb8a": {
+      "ReferenceText": "About",
+      "TranslatedText": "Acerca de"
+    },
     "hce2c434eg0377g425eg82ceg3948a01e8ee4": {
       "ReferenceText": "Accept",
       "TranslatedText": "Aceptar"
+    },
+    "hc5962b8eg6a3ag40b5ga1a9g2999e964c3e7": {
+      "ReferenceText": "Activate",
+      "TranslatedText": "Activar"
+    },
+    "hd6db0ca4g7edag4067g9635g88ad68b24784": {
+      "ReferenceText": "Active",
+      "TranslatedText": "Activado"
+    },
+    "h124f507dge140g406egac22gcb4492950a6e": {
+      "ReferenceText": "Adaptation",
+      "TranslatedText": "Adaptación"
+    },
+    "h15b66875g9270g44d0gb81fgc45670b22652": {
+      "ReferenceText": "Add",
+      "TranslatedText": "Añadir"
+    },
+    "h0f3dda4bgba2ag4debg96c4gf98b471a35e4": {
+      "ReferenceText": "Add entry",
+      "TranslatedText": "Añadir entrada"
+    },
+    "ha588e93ag94d4g4b21gbd50g4863aea40d21": {
+      "ReferenceText": "Aerotheurge",
+      "TranslatedText": "Aeroteurgia"
+    },
+    "h914a85edg6909g48a2gad96g0a7b8d9dcbe1": {
+      "ReferenceText": "All",
+      "TranslatedText": "Todo"
+    },
+    "h8b906121g47deg4978g81c2g25c628412cbd": {
+      "ReferenceText": "Alphabetic",
+      "TranslatedText": "Alfabetico"
     },
     "hff7beb36g46fbg40d9gb13cg2f8680af5b06": {
       "ReferenceText": "Always",
@@ -182,6 +834,10 @@
       "ReferenceText": "Apply",
       "TranslatedText": "Aplicar"
     },
+    "hd7ccabf3gbf19g4f46gac8bg4614e2589714": {
+      "ReferenceText": "Area of effect",
+      "TranslatedText": "Area de efecto"
+    },
     "hbcd07fa8gaaa1g4571gac0eg8a20d7955224": {
       "ReferenceText": "Armor",
       "TranslatedText": "Armadura"
@@ -198,6 +854,10 @@
       "ReferenceText": "Artifacts",
       "TranslatedText": "Artefactos"
     },
+    "hab2af494gdd0dg4a3agacc7g7b2f6ed289c5": {
+      "ReferenceText": "Automatic",
+      "TranslatedText": "Automatico"
+    },
     "h7f4d1a8egfe38g4a39gb104g57738c21fd93": {
       "ReferenceText": "Axe",
       "TranslatedText": "Hacha"
@@ -210,6 +870,34 @@
       "ReferenceText": "Belt",
       "TranslatedText": "Cinturón"
     },
+    "h4ec86ffdge0d0g426cgb3b4g6112e887b9d5": {
+      "ReferenceText": "Benevolence",
+      "TranslatedText": "Benevolencia"
+    },
+    "hbeff45e1gc8d3g4d5fg86a6g4fb41036410a": {
+      "ReferenceText": "Blessed",
+      "TranslatedText": "Bendita"
+    },
+    "hd2164b0fg76dbg4467ga82fg8a228f145091": {
+      "ReferenceText": "Blue",
+      "TranslatedText": "Azul"
+    },
+    "ha9646fd9ge69fg46d2g9fc2gc9442c28041c": {
+      "ReferenceText": "Books",
+      "TranslatedText": "Libros"
+    },
+    "ha8c99111g67d2g4321g8e8cg92282405ebe8": {
+      "ReferenceText": "Boots",
+      "TranslatedText": "Botas"
+    },
+    "heb0326c2g21d3g43b6gbc73ge64a25c6a2b3": {
+      "ReferenceText": "Bow",
+      "TranslatedText": "Arco"
+    },
+    "h5df736bfgcdc9g48e4ga09ag1967abc64832": {
+      "ReferenceText": "Breast",
+      "TranslatedText": "Pecho"
+    },
     "hea4b1852geca7g46f0ga067g33ca3ec8159c": {
       "ReferenceText": "Camera",
       "TranslatedText": "Cámara"
@@ -218,13 +906,93 @@
       "ReferenceText": "Cancel",
       "TranslatedText": "Cancelar"
     },
+    "h42bb0e3cgc574g4f49gbe27gbbba9ecd3ac1": {
+      "ReferenceText": "Celestial",
+      "TranslatedText": "Celestial"
+    },
+    "h1c31b68dgeff1g46fdgae89gf6c08830320a": {
+      "ReferenceText": "Center",
+      "TranslatedText": "Centro"
+    },
+    "h2e29d154g3de9g4a3fga340g6ac1ff21e1b3": {
+      "ReferenceText": "Centurion",
+      "TranslatedText": "Centurión"
+    },
+    "h6108a8b5gd998g4138g9ce5g12cc0695be7f": {
+      "ReferenceText": "Chat",
+      "TranslatedText": "Chat"
+    },
+    "h5f73023dg23f4g4b43g90e6gb2e91b6a20f1": {
+      "ReferenceText": "Clear",
+      "TranslatedText": "Borrar"
+    },
+    "ha8000c0eg67d5g4398g8890gaf8d98931d1b": {
+      "ReferenceText": "Client-side",
+      "TranslatedText": "Lado del cliente"
+    },
+    "hd5213948g0a1bg4d8cg8f64g1f144d44e578": {
+      "ReferenceText": "Close",
+      "TranslatedText": "Cerrar"
+    },
+    "hbef0236fga72cg4b4bg930ag44ba332514dd": {
+      "ReferenceText": "Cloth",
+      "TranslatedText": "Tela"
+    },
+    "h6481bf87g4965g4959g992egc150ee720449": {
+      "ReferenceText": "Cloud",
+      "TranslatedText": "Nube"
+    },
+    "h2eea4c8ag25e9g48c3gbe20g5c84eaf9243b": {
+      "ReferenceText": "Club",
+      "TranslatedText": "Garrote"
+    },
+    "h6cb64038ga8abg40a9g9b65g87af6fb35007": {
+      "ReferenceText": "Color",
+      "TranslatedText": "Color"
+    },
     "hfc9df4bcgd7deg4e05ga37ag1b739d2a9e2b": {
       "ReferenceText": "Combat",
       "TranslatedText": "Combate"
     },
+    "h445d3e76g419eg4938g9bceg5802f0fd6514": {
+      "ReferenceText": "Combat Log",
+      "TranslatedText": "Registro de combate"
+    },
+    "h8899625eg7ef9g4091g8107g351e2b7f147b": {
+      "ReferenceText": "Compatibility",
+      "TranslatedText": "Compatibilidad"
+    },
     "h1f0e8d31gc83cg47e5gb69ag9f133fc64dcd": {
       "ReferenceText": "Confirm",
       "TranslatedText": "Confirmar"
+    },
+    "h2fef0484g1ad5g4422gafb7g5a277c035095": {
+      "ReferenceText": "Consumables",
+      "TranslatedText": "Consumibles"
+    },
+    "h80897d5bg5b2cg4261gbd85gafc7482541fd": {
+      "ReferenceText": "Containers",
+      "TranslatedText": "Contenedores"
+    },
+    "hed140640g9989g44adg9ba8ga1c8ee451488": {
+      "ReferenceText": "Copy",
+      "TranslatedText": "Copiar"
+    },
+    "hf81df634gd4a9g4822g9d16ga65dad39a7af": {
+      "ReferenceText": "Copy to clipboard",
+      "TranslatedText": "Copiar al portapapeles"
+    },
+    "ha8662402g3ee2g4717g91d3g186a7fdc5cb9": {
+      "ReferenceText": "Corpse",
+      "TranslatedText": "Cadáver"
+    },
+    "h9bffc6e1geabfg439agaa63g3fe318e38fbd": {
+      "ReferenceText": "Create",
+      "TranslatedText": "Crear"
+    },
+    "hbe49b67fg603bg46cag9b49g565949e20b31": {
+      "ReferenceText": "Credits",
+      "TranslatedText": "Créditos"
     },
     "h304b2c12g06dag4389gaa3bg0f28e9916d32": {
       "ReferenceText": "Critical Chance",
@@ -246,9 +1014,37 @@
       "ReferenceText": "Dagger",
       "TranslatedText": "Daga"
     },
+    "ha3f8b2c1g4d5eg4a7bgb8c9gf1e2d3c4b5a6": {
+      "ReferenceText": "Damage",
+      "TranslatedText": "Daño"
+    },
+    "h96cff512g4b2dg49bega13bg9f04dbcd72b3": {
+      "ReferenceText": "Date",
+      "TranslatedText": "Fecha"
+    },
+    "h4edd0abfgf4b8g4e23gbc9cg8114fe650234": {
+      "ReferenceText": "Decrement",
+      "TranslatedText": "Disminución"
+    },
+    "h2f5e4b44gb19fg4cdbgacc2gf8e45809f68a": {
+      "ReferenceText": "Default",
+      "TranslatedText": "Por defecto"
+    },
+    "ha01e7516ga580g4f00ga7f3gd59d23ca38c4": {
+      "ReferenceText": "Defiance",
+      "TranslatedText": "Desafío"
+    },
     "hb2e1d20dgd3c2g45b9ga922gf19ea1a12691": {
       "ReferenceText": "Delete",
       "TranslatedText": "Eliminar"
+    },
+    "hd286ded2g4b06g4fedg923cg235ebaa1ae49": {
+      "ReferenceText": "Developer",
+      "TranslatedText": "Desarrollador"
+    },
+    "h3fdf6c58gbfd5g4665g8426g26296acc0e1a": {
+      "ReferenceText": "Dialogue",
+      "TranslatedText": "Dialogo"
     },
     "hc66b270egc5bcg4bc3gbc2bgdd8278522f62": {
       "ReferenceText": "Disable",
@@ -262,25 +1058,65 @@
       "ReferenceText": "Disintegrate",
       "TranslatedText": "Desintegrar"
     },
+    "hed778b0fgee1ag4507ga1ebg7dd249d17ce3": {
+      "ReferenceText": "Down",
+      "TranslatedText": "Abajo"
+    },
+    "h2bb349f7g83aeg41adg9f22gab5497b1a124": {
+      "ReferenceText": "Dual-wielding",
+      "TranslatedText": "Empuñar dos armas"
+    },
+    "h05e03661gafd3g4fddga325gbdbdb19d7645": {
+      "ReferenceText": "Dual-wielding Small",
+      "TranslatedText": "Empuñar dos armas pequeñas"
+    },
+    "h1dca0d1ag8e34g47e9g8cbegfe26d5c277e5": {
+      "ReferenceText": "Dual-wielding Wands",
+      "TranslatedText": "Empuñar dos varitas"
+    },
     "h136f2ef7g80ebg49acgbc4cgfd0a2cbc7250": {
       "ReferenceText": "Duration",
       "TranslatedText": "Duración"
+    },
+    "heb9526cdgd173g429egbd31g82232610b051": {
+      "ReferenceText": "Edit",
+      "TranslatedText": "Editar"
     },
     "h59386967gb899g4f18ga61bg168b8d91f04a": {
       "ReferenceText": "Elementalist",
       "TranslatedText": "Elementalista"
     },
+    "h0e0a45c4g77f2g4bbdga211gdae7cb9176b0": {
+      "ReferenceText": "Embodiments",
+      "TranslatedText": "Personificaciones"
+    },
+    "h44af81d2gaa26g4767gb863g7933f41b4565": {
+      "ReferenceText": "Empty",
+      "TranslatedText": "Vacío"
+    },
     "ha5227515g6663g4386gb3bcga4ffb2043b65": {
       "ReferenceText": "Enable",
-      "TranslatedText": "Activar"
+      "TranslatedText": "Habilitar"
     },
     "he58ba92dg936fg49fagac2bg61a9c20dd142": {
       "ReferenceText": "Enabled",
-      "TranslatedText": "Activado"
+      "TranslatedText": "Habilitado"
+    },
+    "h7c901de9gb42ag4a86g9e99gf92635df0998": {
+      "ReferenceText": "Entropy",
+      "TranslatedText": "Entropía"
+    },
+    "h3e8e86e9g661eg4a3dga574ged9d4b424610": {
+      "ReferenceText": "Epip",
+      "TranslatedText": "Epip"
     },
     "ha5ce3e75g6795g493bgbd94g5d7779a15deb": {
       "ReferenceText": "Equipment",
       "TranslatedText": "Equipo"
+    },
+    "haa9f4fb6gad49g4288ga0a9ga52d389bc69d": {
+      "ReferenceText": "Examine",
+      "TranslatedText": "Examinar"
     },
     "h4b779123g7e18g4655g81e3ga5a0dfcc5d34": {
       "ReferenceText": "Exit",
@@ -294,9 +1130,17 @@
       "ReferenceText": "Filters",
       "TranslatedText": "Filtros"
     },
+    "h68ee1bc9gaf81g43a1g8d72g9e48a6d8b953": {
+      "ReferenceText": "Focused Artifact",
+      "TranslatedText": "Artefacto focalizado"
+    },
     "h8d88a6c9gb72cg422fg8929g396e84f1e77b": {
       "ReferenceText": "Food and Drinks",
       "TranslatedText": "Consumibles"
+    },
+    "hdb77af8agd827g4a54gb80ag4540ab23988d": {
+      "ReferenceText": "Furniture",
+      "TranslatedText": "Muebles"
     },
     "h9c53529bg5bc1g4005g9143g216bc58b959e": {
       "ReferenceText": "General",
@@ -310,13 +1154,33 @@
       "ReferenceText": "Gloves",
       "TranslatedText": "Guantes"
     },
+    "h12213140gf541g443ag82ecgaab544f0502a": {
+      "ReferenceText": "Greed",
+      "TranslatedText": "Codicia"
+    },
+    "hf7e4ab5egf7deg4432gb346g217f6a162608": {
+      "ReferenceText": "Green",
+      "TranslatedText": "Verde"
+    },
     "h7f208716g53a7g4f87ga23eg57dd190a5372": {
       "ReferenceText": "Ground",
-      "TranslatedText": "Piso"
+      "TranslatedText": "Suelo"
+    },
+    "h9d1f7a3egc5b2g4e81gb3f6g2a7c4e8d9b1f": {
+      "ReferenceText": "Healing",
+      "TranslatedText": "Curación"
+    },
+    "hac470828g9eecg4770g9df8g33c48faa05e6": {
+      "ReferenceText": "Health Bars",
+      "TranslatedText": "Barras de salud"
     },
     "h0212f2a7gcebag4eaag8641g64cfb7bfc0d2": {
       "ReferenceText": "Helmet",
       "TranslatedText": "Casco"
+    },
+    "h43418d76g367bg4462g9128g2e8411de907d": {
+      "ReferenceText": "Help",
+      "TranslatedText": "Ayuda"
     },
     "h1a45624fgcbe1g48b8g9b4ag23e6f8cebe67": {
       "ReferenceText": "Hidden",
@@ -326,9 +1190,53 @@
       "ReferenceText": "Hide",
       "TranslatedText": "Ocultar"
     },
+    "h3140c19bgec23g4a62g8d4ag9703a6bf89f4": {
+      "ReferenceText": "Horns",
+      "TranslatedText": "Cuernos"
+    },
+    "h50e1fa5dg66c8g49dagb30bgcafb9a2886fd": {
+      "ReferenceText": "Hotbar",
+      "TranslatedText": "Barra rápida"
+    },
+    "h7c16563egd7cdg471cga0c5g30aa3344eeda": {
+      "ReferenceText": "Huntsman",
+      "TranslatedText": "Cazador"
+    },
+    "h5837c5abg3931g4b5cgbffdgd634be631879": {
+      "ReferenceText": "Hydrosophist",
+      "TranslatedText": "Hidrosofista"
+    },
+    "hd4148b10gb4e1g4550gbe4dgcdf246c626f1": {
+      "ReferenceText": "INIT",
+      "TranslatedText": "INIC"
+    },
+    "h429930a8g7b96g48cag8be4gc0bad3a2dc19": {
+      "ReferenceText": "Incarnate Champion",
+      "TranslatedText": "Adalid reencarnado"
+    },
+    "h35ed4408g3e32g4d16ga1d8g148559bae84a": {
+      "ReferenceText": "Increment",
+      "TranslatedText": "Incremento"
+    },
+    "h829886b0g20a7g4185gb5c8g84ac8ce1402a": {
+      "ReferenceText": "Info",
+      "TranslatedText": "Info"
+    },
+    "h32aa040fg9eecg4437gaa33g8b89393ed91a": {
+      "ReferenceText": "Ingredients",
+      "TranslatedText": "Ingredientes"
+    },
+    "haf50e434g26ecg44b2ga0a4gf24ec486c7e5": {
+      "ReferenceText": "Interact",
+      "TranslatedText": "Interactuar"
+    },
     "he8c517d9gc48fg42f8ga501g35f9909946b9": {
       "ReferenceText": "Inventory",
       "TranslatedText": "Inventario"
+    },
+    "h35dfd330gc074g4e79g8243g8ed2e6952b03": {
+      "ReferenceText": "Item",
+      "TranslatedText": "Objeto"
     },
     "h543a5832g1c08g4c3eg9e21g9ee1414c9941": {
       "ReferenceText": "Item Slot",
@@ -338,25 +1246,273 @@
       "ReferenceText": "Items",
       "TranslatedText": "Objetos"
     },
+    "hf791f6e7g31cdg4e84gb349g383ad5b4409c": {
+      "ReferenceText": "Jewelry",
+      "TranslatedText": "Joyería"
+    },
+    "h64beeb05g019ag4a0agb151g974864cc5625": {
+      "ReferenceText": "Journal",
+      "TranslatedText": "Diario"
+    },
+    "h65a3a042g1e2eg4d6eg9e9fg31c908c1efe9": {
+      "ReferenceText": "Keybind",
+      "TranslatedText": "Tecla asignada"
+    },
+    "hc49c127cge8a7g426dga569g09c5fb0e92f7": {
+      "ReferenceText": "Keybind: %s",
+      "TranslatedText": "Teclas asignadas: %s"
+    },
     "hebad38dcg58c3g4a03gb44eg02833543ba38": {
       "ReferenceText": "Keybinds",
-      "TranslatedText": "Atajos de acceso"
+      "TranslatedText": "Asignación de teclas"
+    },
+    "h2f44a9c7ge634g4630gae76g62a133475f12": {
+      "ReferenceText": "Keys",
+      "TranslatedText": "Teclas"
+    },
+    "hae4f0f05geeb8g4aaagabc1gb990717dd33e": {
+      "ReferenceText": "Keyword",
+      "TranslatedText": "Palabra clave"
     },
     "h7e55ac61g269fg4f0dgabf9g06cbe52d0d22": {
       "ReferenceText": "Knife",
       "TranslatedText": "Cuchillo"
     },
+    "hd790b2dcg7db3g478bg8fb6g96dfabe9dbd2": {
+      "ReferenceText": "Layer",
+      "TranslatedText": "Capa"
+    },
+    "h7038367dgd010g46fbg9b9fg7c5c40d7ef44": {
+      "ReferenceText": "Leather",
+      "TranslatedText": "Cuero"
+    },
+    "h8ac83ff6g90a0g4082gaaf0gd300c042db9a": {
+      "ReferenceText": "Left",
+      "TranslatedText": "Izquierda"
+    },
+    "h16088a37gd5b2g4bf3g9f7fgc3477eda6c4d": {
+      "ReferenceText": "Leggings",
+      "TranslatedText": "Mallas"
+    },
+    "h43d39739g75fbg4205g9a45g75447dd59aae": {
+      "ReferenceText": "Level",
+      "TranslatedText": "Nivel"
+    },
+    "h7d163e38ga9d5g410fg814agcafb2e2844ec": {
+      "ReferenceText": "Level %d+",
+      "TranslatedText": "Nivel %d+"
+    },
+    "h45ce9d99gf8b6g4d3dgb6dagdbc9c03d3287": {
+      "ReferenceText": "Level %d-%d",
+      "TranslatedText": "Nivel %d-%d"
+    },
+    "h4e8c6b2dga9f1g4735g8c2egb4d7f1e3a5c8": {
+      "ReferenceText": "Lifesteal",
+      "TranslatedText": "Robo de vida"
+    },
+    "hdeeae4bcgd104g4beagbf88g052d13e28756": {
+      "ReferenceText": "Load",
+      "TranslatedText": "Cargar"
+    },
+    "h04a0f08aga2a8g42c3g8758g0d89d36a669c": {
+      "ReferenceText": "Lying",
+      "TranslatedText": "Tumbado"
+    },
+    "hb2c6a1a0gbac4g45e2gb2dcg12010a8fa2c8": {
+      "ReferenceText": "Mace",
+      "TranslatedText": "Maza"
+    },
+    "hca66322agafb6g4525g8bcfg694d1565c57e": {
+      "ReferenceText": "Magical",
+      "TranslatedText": "Mágico"
+    },
+    "he34c158cg6a25g471fg8866g8d9b9583d78e": {
+      "ReferenceText": "Mainhand",
+      "TranslatedText": "Mano hábil"
+    },
+    "h1b456c73gd007g49acgab1eg66475ca108d2": {
+      "ReferenceText": "Masterworked",
+      "TranslatedText": "Magistral"
+    },
+    "h6ac3a705g41f6g43d9g9d45ge53900932b94": {
+      "ReferenceText": "Meditate",
+      "TranslatedText": "Meditar"
+    },
+    "h09acaf2cg8298g41f4ga78dg16c30e9adf06": {
+      "ReferenceText": "Middle Left",
+      "TranslatedText": "Centro izquierda"
+    },
+    "hdd93bad2g8657g470ag95f3gaa828f7b5537": {
+      "ReferenceText": "Middle Right",
+      "TranslatedText": "Centro derecha"
+    },
+    "h336ff240ga7a7g46b9g97e3g8a671d9206b3": {
+      "ReferenceText": "Minimap",
+      "TranslatedText": "Minimapa"
+    },
+    "h20175646g1124g48cag88ceg0b909cd717cd": {
+      "ReferenceText": "Misc.",
+      "TranslatedText": "Misc."
+    },
+    "h4a4e92cagdaabg49a0g928dg5f01f8b44e80": {
+      "ReferenceText": "Miscellaneous",
+      "TranslatedText": "Miscelánea"
+    },
+    "h1e8ef1aeg06dag4d82gba3bg7e4cfd31f36f": {
+      "ReferenceText": "Modifier",
+      "TranslatedText": "Modificador"
+    },
+    "h44116ad8g6ba7g40c5g86cfgde2042d5bc58": {
+      "ReferenceText": "Name",
+      "TranslatedText": "Nombre"
+    },
+    "hb09a2fc1g7ad5g4caag8606g936398d62a3b": {
+      "ReferenceText": "Necromancer",
+      "TranslatedText": "Nigromante"
+    },
+    "hdf3c7f54g8619g408fgb6bfgb716b7902125": {
+      "ReferenceText": "Never",
+      "TranslatedText": "Nunca"
+    },
+    "h1aedd70egab23g4218gb9cdg04ff62ebdf60": {
+      "ReferenceText": "New Game",
+      "TranslatedText": "Partida nueva"
+    },
+    "ha752b7e8g5211g424fg9350g7111ead5cbac": {
+      "ReferenceText": "Next",
+      "TranslatedText": "Siguiente"
+    },
+    "h9a1bb000g2aabg4302g8c79g04a628aa626e": {
+      "ReferenceText": "Next Section",
+      "TranslatedText": "Siguiente sección"
+    },
+    "h45a75b5agbe29g438dgbf17g6a9362cd7eed": {
+      "ReferenceText": "No Filter",
+      "TranslatedText": "Sin filtro"
+    },
+    "h22852a75g8a17g410cgbd3fg5f0c5a8ced5e": {
+      "ReferenceText": "None",
+      "TranslatedText": "Ninguno"
+    },
     "hc2b715dfgf2a2g4ea3g8691gbc66ca160a1d": {
       "ReferenceText": "Notifications",
       "TranslatedText": "Notificaciones"
+    },
+    "h8fde1eb5g49cdg43d4g9a15g4e33a2847f23": {
+      "ReferenceText": "Occultist",
+      "TranslatedText": "Ocultista"
+    },
+    "h540c1336g27b1g4382gb911g8adced234ee6": {
+      "ReferenceText": "Off",
+      "TranslatedText": "Desactivado"
+    },
+    "h43aedb3bg299fg4337ga31fg2ed667483f11": {
+      "ReferenceText": "Offhand",
+      "TranslatedText": "Mano torpe"
+    },
+    "h80e38523g223ag4562g9957g3fafce45a084": {
+      "ReferenceText": "On",
+      "TranslatedText": "Activado"
+    },
+    "h0e559c51gea17g4f88gaf6dg0a9b53d3a634": {
+      "ReferenceText": "One-handed",
+      "TranslatedText": "A una mano"
+    },
+    "h206d69a7g9033g4ba9gb553g806e279da47b": {
+      "ReferenceText": "Orange",
+      "TranslatedText": "Naranja"
     },
     "h3e13ea04gcd9bg4630gabeagbc5f5095f684": {
       "ReferenceText": "Overhaul",
       "TranslatedText": "Mejorado"
     },
+    "hbb33eea8g0ce7g4bbcga719gc5c4e7811d4a": {
+      "ReferenceText": "Overhead",
+      "TranslatedText": "Encima de la cabeza"
+    },
+    "h2b8070d4g238ag4064g807bg399db846c484": {
+      "ReferenceText": "Party Members",
+      "TranslatedText": "Miembros del grupo"
+    },
+    "h63ede9d0g0e86g4079ga81eg9ad76eb5c6df": {
+      "ReferenceText": "Paste",
+      "TranslatedText": "Pegar"
+    },
+    "h4e09e95aga08bg4250g821bg910ba2bef9ca": {
+      "ReferenceText": "Paucity",
+      "TranslatedText": "Escasez"
+    },
+    "h7fafa02fg8cfdg4ff0g8f14g51597db59549": {
+      "ReferenceText": "Plate",
+      "TranslatedText": "De placas"
+    },
+    "haa78ab06gafaag4c9dg910bg9f5c8c81b22c": {
+      "ReferenceText": "Polymorph",
+      "TranslatedText": "Polimorfar"
+    },
+    "h962807b6g8756g412dga48eg5a2c6a71e76f": {
+      "ReferenceText": "Potions",
+      "TranslatedText": "Pociones"
+    },
+    "h2db813e3g9cceg439agbdf6g1280e3902681": {
+      "ReferenceText": "Predator",
+      "TranslatedText": "Depredador"
+    },
+    "hb6171987gab82g4fdcgbff3gcc635d063926": {
+      "ReferenceText": "Presence",
+      "TranslatedText": "Presencia"
+    },
+    "h35aae55eg8978g4167gbd48g16d0ef3fbc62": {
+      "ReferenceText": "Preview",
+      "TranslatedText": "Vista previa"
+    },
+    "h5bf72ea7ge22ag4ccag9c30g88d06bcd9cc6": {
+      "ReferenceText": "Previous",
+      "TranslatedText": "Anterior"
+    },
+    "hd3daf1b6g1405g478agaf4fga0ebc65ebfc1": {
+      "ReferenceText": "Previous Section",
+      "TranslatedText": "Sección anterior"
+    },
+    "ha53ef891g707cg4195g9c43g556d65e0e3e3": {
+      "ReferenceText": "Prosperity",
+      "TranslatedText": "Prosperidad"
+    },
+    "he817378ege243g4985gaf21g502181dcf2e6": {
+      "ReferenceText": "Purified",
+      "TranslatedText": "Purificado"
+    },
+    "h4d7e7f36g5538g4195gbcd8g59db24ac7bc7": {
+      "ReferenceText": "Purity",
+      "TranslatedText": "Pureza"
+    },
+    "h02f2946agf229g4398g8acfga7abe6a9bf0b": {
+      "ReferenceText": "Pyrokinetic",
+      "TranslatedText": "Piroquinético"
+    },
     "h4e1defceg6104g42adg8da7g5d484b8e589f": {
       "ReferenceText": "Radius",
       "TranslatedText": "Radio"
+    },
+    "hcb50611fg556ag42f1gac9fgd36826106744": {
+      "ReferenceText": "Random",
+      "TranslatedText": "Aleatorio"
+    },
+    "hce1fce1ega375g4e85g8adcg22da632e1097": {
+      "ReferenceText": "Rarity",
+      "TranslatedText": "Rareza"
+    },
+    "h8a290a77g93c2g4821g8019gc74551cb306a": {
+      "ReferenceText": "Reactions",
+      "TranslatedText": "Reacciones"
+    },
+    "h0e272276g80feg4fe8gbc82g620aa85b0cbc": {
+      "ReferenceText": "Red",
+      "TranslatedText": "Rojo"
+    },
+    "h5c2d8e4agb7f3g4926g8a1dg3f6e9c2b4d5a": {
+      "ReferenceText": "Reflected Damage",
+      "TranslatedText": "Daño reflejado"
     },
     "h974c404ag23a3g4926gbf2fg8d4c881e37ea": {
       "ReferenceText": "Remove",
@@ -382,6 +1538,14 @@
       "ReferenceText": "Ring",
       "TranslatedText": "Anillo"
     },
+    "h1a5fc697g8419g4d7cg87eagf9632537ff34": {
+      "ReferenceText": "Robes",
+      "TranslatedText": "Ropas"
+    },
+    "h2bd7eaecg00fag4a26g945dga78b431688e0": {
+      "ReferenceText": "Runes",
+      "TranslatedText": "Runas"
+    },
     "he007d2e4gc918g475cgbca9g7edc91ad34ab": {
       "ReferenceText": "SP",
       "TranslatedText": "PF"
@@ -389,6 +1553,10 @@
     "hadee236cg225ag440fgb2fcg7da77645bc67": {
       "ReferenceText": "Save",
       "TranslatedText": "Guardar"
+    },
+    "h7ca5d696g5244g435eg887bg524f556990f6": {
+      "ReferenceText": "Scoundrel",
+      "TranslatedText": "Canalla"
     },
     "h02b0d0b3g900cg442cg9686gb4d5f7e405f3": {
       "ReferenceText": "Scroll Down",
@@ -402,45 +1570,241 @@
       "ReferenceText": "Scrolls",
       "TranslatedText": "Pergaminos"
     },
+    "hafe6938fgde3dg45d3g8437g8dc15104fa65": {
+      "ReferenceText": "Server-side",
+      "TranslatedText": "Lado del servidor"
+    },
     "hbd6a0da2gd153g40c7g972agb0d16bfe78d4": {
       "ReferenceText": "Settings",
       "TranslatedText": "Configuración"
+    },
+    "h0b5cea35gfa34g4c80gab49gdafdf7136ea3": {
+      "ReferenceText": "Shape",
+      "TranslatedText": "Forma"
     },
     "h3d0006a6g5449g47fdg91d6g2920c42ea0f3": {
       "ReferenceText": "Shield",
       "TranslatedText": "Escudo"
     },
+    "h90d55750g725fg4980gb048g03ef18af8079": {
+      "ReferenceText": "Shift+Click",
+      "TranslatedText": "Shift+Click"
+    },
+    "h86da6b32g7b2cg42a8gb694g8880663dd9e5": {
+      "ReferenceText": "Show by default",
+      "TranslatedText": "Mostrar por defecto"
+    },
+    "h5ecce569g84c2g466eg923fg262f3b6eb689": {
+      "ReferenceText": "Show when holding Shift",
+      "TranslatedText": "Mostrar al mantener Shift"
+    },
+    "h7bf8da3bg45f2g4f23gab94g139d4205a6e6": {
+      "ReferenceText": "Sitting",
+      "TranslatedText": "Sentado"
+    },
+    "hedfa43d8g9813g4f0cg92b2g012c313568aa": {
+      "ReferenceText": "Size",
+      "TranslatedText": "Tamaño"
+    },
+    "h81299213g96fcg4c2cg9790g96ac44c22a4b": {
+      "ReferenceText": "Skill",
+      "TranslatedText": "Habilidad"
+    },
     "h4fc7301egc609g4739g9752g7b0fae2e8c5b": {
       "ReferenceText": "Skillbooks",
-      "TranslatedText": "Libros de hechizos"
+      "TranslatedText": "Libros de habilidades"
     },
     "h14674f13g78c9g49ecgac6dgbf7a95039189": {
       "ReferenceText": "Skills",
       "TranslatedText": "Habilidades"
     },
+    "h17e9949ege435g4e52ga279g3818b0f3184b": {
+      "ReferenceText": "Slots",
+      "TranslatedText": "Ranuras"
+    },
+    "hb75e3597gaf4fg4da0gab70g2970b9d4a621": {
+      "ReferenceText": "Small Weapon",
+      "TranslatedText": "Arma pequeña"
+    },
+    "h3a1d4228ga393g44d8g8588ga5a2d81ca956": {
+      "ReferenceText": "Source Infuse",
+      "TranslatedText": "Imbuir de Fuente"
+    },
+    "hee5bca62g5b34g4846g92fdgdaafaa1a5625": {
+      "ReferenceText": "Sourcery",
+      "TranslatedText": "Magia de la Fuente"
+    },
+    "hefb45469g4aabg4a8ega8aagbed67af313e1": {
+      "ReferenceText": "Spear",
+      "TranslatedText": "Lanza"
+    },
+    "h55519c1fgecd7g4c73gafb2gebf09ecf7168": {
+      "ReferenceText": "Staff",
+      "TranslatedText": "Bastón"
+    },
+    "h807e1cacgfe65g4153gb4dfg2ca7fa75dd28": {
+      "ReferenceText": "Start",
+      "TranslatedText": "Empezar"
+    },
     "h77ccbac2g8c6ag414fg8760g70ec87d3aa69": {
       "ReferenceText": "Statistics",
       "TranslatedText": "Estadísticas"
+    },
+    "h7187736egcc52g416dga221gc4f17ca41160": {
+      "ReferenceText": "Statuses",
+      "TranslatedText": "Estados"
+    },
+    "h3a0f5c0fg2207g403bg9c7fge9fae83627f9": {
+      "ReferenceText": "Summoning",
+      "TranslatedText": "Invocación"
+    },
+    "h7b9e3a1cg2f4dg4c8egad7bg6e5f4c3b2a19": {
+      "ReferenceText": "Surface Damage",
+      "TranslatedText": "Daño de superficie"
     },
     "h0f112ed1gcc18g470egaf01ga5cd65d1f22b": {
       "ReferenceText": "Sword",
       "TranslatedText": "Espada"
     },
+    "h838a3463g5591g43ebg92eagda16f66495cd": {
+      "ReferenceText": "Tags",
+      "TranslatedText": "Etiquetas"
+    },
+    "h6d0736c9g574bg488eg8027g731140f8af91": {
+      "ReferenceText": "Talents",
+      "TranslatedText": "Talentos"
+    },
+    "h48e0051bg2cc7g4ef2gbea8gbe8152ee6413": {
+      "ReferenceText": "Team Pinewood",
+      "TranslatedText": "Team Pinewood"
+    },
+    "hec4f779bg15dcg4daeg9f74g7fd4f9075375": {
+      "ReferenceText": "Tools",
+      "TranslatedText": "Herramientas"
+    },
     "h921639b1g5656g4eafg9c4dg735bda9ba283": {
       "ReferenceText": "Tooltips",
       "TranslatedText": "Descripciones emergentes"
+    },
+    "hf6bdf5f4g2efag48b7g85f0g04cf5bd9aef4": {
+      "ReferenceText": "Trade",
+      "TranslatedText": "Comerciar"
+    },
+    "hc9fdc733gd227g4b1ega50egabad80fa56c3": {
+      "ReferenceText": "Two-handed",
+      "TranslatedText": "A dos manos"
+    },
+    "h3bc14f6dg6448g4fefgb74bgefc5e476a72f": {
+      "ReferenceText": "Two-handed Sword",
+      "TranslatedText": "Espada a dos manos"
     },
     "h4119cfcegbfc2g4045gbeecgfb1c96de38e2": {
       "ReferenceText": "Type",
       "TranslatedText": "Tipo"
     },
+    "ha7eaf544gfd75g4e8fgba7bg671c0383313e": {
+      "ReferenceText": "Unarmed",
+      "TranslatedText": "Desarmado"
+    },
     "h0879c1f1gc016g460egba26gd81e2cca18a2": {
       "ReferenceText": "Unbound",
       "TranslatedText": "Sin asignar"
     },
+    "h6a89a066g7f22g43b2g9abcg0932cf6f3e5d": {
+      "ReferenceText": "Unknown",
+      "TranslatedText": "Desconocido"
+    },
+    "h1969b8b0ge281g4c5ag8297g24e31fd2aa7c": {
+      "ReferenceText": "Unnamed",
+      "TranslatedText": "Sin nombre"
+    },
+    "h5c0045dbgbeb9g4be4g8575g16120176d671": {
+      "ReferenceText": "Up",
+      "TranslatedText": "Arriba"
+    },
+    "h344c2ea2g2d80g4a1eg818bgadcc4988a1d6": {
+      "ReferenceText": "Use",
+      "TranslatedText": "Usar"
+    },
     "h6a473ba0g726bg4188g811fgfa83c0b3def2": {
       "ReferenceText": "Vanilla",
       "TranslatedText": "Original"
+    },
+    "h8f43167fge54bg419ag8b9agf80ad45e5c87": {
+      "ReferenceText": "Violent Strikes",
+      "TranslatedText": "Golpes violentos"
+    },
+    "hd8a9153ega669g4118g9c78g0a242b67fb5a": {
+      "ReferenceText": "Visible",
+      "TranslatedText": "Visible"
+    },
+    "h25fa3d4fg6833g4bb5ga16eg33b2fa3d3d2e": {
+      "ReferenceText": "Vitality Void",
+      "TranslatedText": "Vacío vital"
+    },
+    "haf5c4d50gd6c7g42f6g8ca3g43f30e6385d1": {
+      "ReferenceText": "Vitals",
+      "TranslatedText": "Puntos vitales"
+    },
+    "h921878e4ge51ag4c8bg9485g0eb1e2f211fb": {
+      "ReferenceText": "Volatile Armor",
+      "TranslatedText": "Armadura volátil"
+    },
+    "h1fbb9977g36ffg4bc6g80f4gb3ce632a38f2": {
+      "ReferenceText": "Voracity",
+      "TranslatedText": "Voracidad"
+    },
+    "he0847edfg24f4g4259ga31bg1f665425e26c": {
+      "ReferenceText": "Wand",
+      "TranslatedText": "Varita"
+    },
+    "h0623ae9ag95ddg4034g9313g14ab02fd44a4": {
+      "ReferenceText": "Wand & Shield",
+      "TranslatedText": "Varita y escudo"
+    },
+    "h4a44e189g9952g4edagb5efg9d56cba381f4": {
+      "ReferenceText": "Ward",
+      "TranslatedText": "Guarda"
+    },
+    "h06dec330gb7d7g49bcg89d5g0c7c6f737147": {
+      "ReferenceText": "Warfare",
+      "TranslatedText": "Contienda"
+    },
+    "h6504d954gcc4fg4008ga5d1g32d40eef13e0": {
+      "ReferenceText": "Warning",
+      "TranslatedText": "Aviso"
+    },
+    "h8192e5abg5593g45ccgbcb9gd6b79952ed2d": {
+      "ReferenceText": "Weapon",
+      "TranslatedText": "Arma"
+    },
+    "h53ac110bgde75g4517ga5a6gdb5daf3abc88": {
+      "ReferenceText": "Weapon Type",
+      "TranslatedText": "Tipo de arma"
+    },
+    "hbcadc230g935eg4da1ga40dg153966dd04a2": {
+      "ReferenceText": "Wings",
+      "TranslatedText": "Alas"
+    },
+    "hc9809692g2710g43e5g9e8ege3bd035472ac": {
+      "ReferenceText": "Wither",
+      "TranslatedText": "Marchitar"
+    },
+    "he37d0176g8178g468cga11fg746dc1937a81": {
+      "ReferenceText": "Yellow",
+      "TranslatedText": "Amarillo"
+    },
+    "hac8aa82cgd83cg4ff7g8d25gc2ada09d8c93": {
+      "ReferenceText": "Zoom in",
+      "TranslatedText": "Acercar vista"
+    },
+    "h1a702168gb147g47b3gb525g55ab7ca95ce2": {
+      "ReferenceText": "Zoom out",
+      "TranslatedText": "Alejar vista"
+    },
+    "h97f62f62gcd0fg4addg9db9g5504788bcb50": {
+      "ReferenceText": "Tier",
+      "TranslatedText": "Rango"
     },
     "ha6bf3f4cg6de4g4ac8gb706g3f39de8376c3": {
       "ReferenceText": "Teleport to",
@@ -478,8 +1842,12 @@
       "ReferenceText": "Save/Load UI",
       "TranslatedText": "Guardar/Cargar UI"
     },
+    "h3b085ee9g7e53g4d41gb55fg7c035b5a44d1": {
+      "ReferenceText": "Settings specific to Epic Encounters 2.",
+      "TranslatedText": "Ajustes especificos para Epic Encounters 2."
+    },
     "h98c83d5fgd30dg41f6g825ag14707c6db182": {
-      "ReferenceText": "Simplified Chinese translation by Ainsky",
+      "ReferenceText": "Simplified Chinese translation by Ainsky & HeiMao",
       "TranslatedText": "Traducción a Chino Simplificado por Ainsky"
     },
     "h4a3e28fag3595g4753gb507g4423068aeda8": {
@@ -488,7 +1856,11 @@
     },
     "hb6222658gfc63g4d1ag8c41g71f86ef5ec99": {
       "ReferenceText": "Spanish translation by AquaVXI",
-      "TranslatedText": "Traducción al Español por AquaVXI"
+      "TranslatedText": "Traducción al Español por Anacronica y AquaVXI"
+    },
+    "h10e67f1agfadcg40d5ga31ag0cbbe61c180b": {
+      "ReferenceText": "Tip of the day",
+      "TranslatedText": "Consejo del día"
     },
     "hf61f1a35g7ee7g4b79g8728g9a278d2522b0": {
       "ReferenceText": "Area Transition Label Duration",
@@ -550,6 +1922,18 @@
       "ReferenceText": "Toggles visibility of the minimap UI element.",
       "TranslatedText": "Alterna la visibilidad del minimapa."
     },
+    "h59c5aa71g729ag4677gaabagd4678e6e016a": {
+      "ReferenceText": "Hardware Acceleration",
+      "TranslatedText": "Aceleración por Hardware"
+    },
+    "h8317485ag3f62g424dg9171ge5cc69910d77": {
+      "ReferenceText": "Redo",
+      "TranslatedText": "Rehacer"
+    },
+    "hf41b62a3g4357g4641g836bg0ad425b11c0c": {
+      "ReferenceText": "Undo",
+      "TranslatedText": "Deshacer"
+    },
     "hed5f3515g0bcdg4e22ga774gb2221e6b308f": {
       "ReferenceText": "Custom Line 1",
       "TranslatedText": "Linea personzalizada 1"
@@ -597,6 +1981,14 @@
     "h7e532f24g51f1g439cg9851g8ff8f12a6b17": {
       "ReferenceText": "When holding Shift",
       "TranslatedText": "Presionando Mayúsculas"
+    },
+    "hb98d5bd4g800cg4d76gb941g7c3c59bd9553": {
+      "ReferenceText": "Show overhead health bars",
+      "TranslatedText": "Mostrar B/H"
+    },
+    "he085d18bge863g4bf2ga811g562dcc358d76": {
+      "ReferenceText": "While held, shows health bars and Battered/Harried amounts over the heads of characters in combat.",
+      "TranslatedText": "Muestra la cantidad de B/H sobre la cabeza de los personajes en combate."
     },
     "hd15285dag87d6g450cg8f17gd663d87a474e": {
       "ReferenceText": "Chain/Unchain",
@@ -651,7 +2043,7 @@
       "TranslatedText": "Radio predeterminado"
     },
     "ha9cb323cgaba1g42ddg9710g6b10d180a1cf": {
-      "ReferenceText": "Determines how items filtered-out by other settings are treated.<br>- Hide items: filtered-out items are not shown in the UI.<br>- Grey out items: filtered-out items are shown greyed-out and moved to the end of the list.",
+      "ReferenceText": "Determines how items filtered-out by other settings are treated.<br>- Hide items: filtered-out items are not shown in the UI.<br>- Grey out items: filtered-out items are shown greyed-out and moved to the end of the list.<br><br>Filtered-out items will not be looted when using the \"Loot all\" button.",
       "TranslatedText": "Determina cómo se tratan los objetos filtrados por otras configuraciones.<br>- Ocultar: los objetos filtrados no se muestran en la interfaz de usuario.<br>- Atenuar objetos: los objetos filtrados se muestran atenuados y se mueven al final de la lista."
     },
     "h63dc15c7g9d83g495cg9555g0a3d9a468100": {
@@ -723,7 +2115,7 @@
       "TranslatedText": "Botín rápido"
     },
     "h0547ce79g8094g4cb4gb975g81cc0b5c9b6a": {
-      "ReferenceText": "Quick Loot is a feature that allows you to loot nearby containers and corpses from a unified UI. Access it by holding down its \"Search\" keybind.",
+      "ReferenceText": "Quick Loot is a feature that allows you to loot nearby containers and corpses from a unified UI. Access it by holding down its \"Start Search\" keybind.",
       "TranslatedText": "Botín Rápido es una función que permite registrar contenedores y cadáveres cercanos desde una nueva interfaz unificada. Accede a él presionando su tecla de acceso rápido \"Buscar\"."
     },
     "ha539c465g36e0g4780g9892g58e33578124f": {
@@ -756,7 +2148,7 @@
     },
     "hac06b15egc508g40b1gb729gf0951d875d5f": {
       "ReferenceText": "We do not have a bedroll to rest on!",
-      "TranslatedText": "¡No tenemos un rollo de cama para descansar!"
+      "TranslatedText": "¡No tenemos un petate para descansar!"
     },
     "h94b55185g6055g42b9gac5bgc6bedbffdfef": {
       "ReferenceText": "Choose an icon...",
@@ -793,6 +2185,14 @@
     "h51a61f00g9350g4a6eg943bg340d01c6b8a4": {
       "ReferenceText": "Store on Lady Vengeance",
       "TranslatedText": "Guardar en el Lady Venganza"
+    },
+    "h47312526g9ce5g4deeg8e67gde4e20811748": {
+      "ReferenceText": "Book read.",
+      "TranslatedText": "Libro leído."
+    },
+    "he782b845g749cg4c62g9095g0164424ed054": {
+      "ReferenceText": "Key used.",
+      "TranslatedText": "Llave usada."
     },
     "h042a555bg1f1dg43efg97a8g0df8238a0eb5": {
       "ReferenceText": "Background Opacity",
@@ -869,6 +2269,10 @@
     "h8f54bda9g54cdg4390gb819g7d0af8b9d0ef": {
       "ReferenceText": "Opaque Background",
       "TranslatedText": "Opacidad de fondo"
+    },
+    "h35bb3fefg60e1g4498gba12g4b44112b6239": {
+      "ReferenceText": "Applied by %s",
+      "TranslatedText": "Aplicado por %s"
     },
     "h61ee7e1ag46beg4da5g9ba9g8763560995b6": {
       "ReferenceText": "Owned by %s",

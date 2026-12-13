@@ -118,7 +118,7 @@ local EpipSettingsMenu = {
         },
         TranslationCredits_Spanish = {
             Handle = "hb6222658gfc63g4d1ag8c41g71f86ef5ec99",
-            Text = "Spanish translation by AquaVXI",
+            Text = "Spanish translation by Anacronica & AquaVXI",
             ContextDescription = [[Displayed at the bottom of the info Epip settings tab]],
         },
         TranslationCredits_Polish = {

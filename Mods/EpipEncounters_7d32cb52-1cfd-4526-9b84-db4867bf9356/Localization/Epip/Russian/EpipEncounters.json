@@ -50,14 +50,6 @@
       "ReferenceText": "Speed up world tooltip item pick-ups",
       "TranslatedText": "Ускорить подбирание предметов"
     },
-    "hb98d5bd4g800cg4d76gb941g7c3c59bd9553": {
-      "ReferenceText": "Show B/H",
-      "TranslatedText": "Показать B/H"
-    },
-    "he085d18bge863g4bf2ga811g562dcc358d76": {
-      "ReferenceText": "Shows B/H amounts over the heads of characters in combat.",
-      "TranslatedText": "При удержании, показывает количество стаков Battered/Harried над персонажами в бою."
-    },
     "ha9ce71a4g7cd4g4099g8017g025c472ef4e6": {
       "ReferenceText": "%d Free Moves Left",
       "TranslatedText": "Осталось %d беспл. хода"
@@ -394,11 +386,11 @@
       "ReferenceText": "Raid Failed!",
       "TranslatedText": "Рейд провален!"
     },
-    "hde82ec74g19fcg4737g90b8g4b2ab8dd10ad": {
+    "hc65f56cegc174g497eg8cd3g868daf684df1": {
       "ReferenceText": "Raid Mechanics",
       "TranslatedText": "Механика рейда"
     },
-    "hc65f56cegc174g497eg8cd3g868daf684df1": {
+    "hde82ec74g19fcg4737g90b8g4b2ab8dd10ad": {
       "ReferenceText": "Raid Mechanics",
       "TranslatedText": "Механика рейда"
     },
@@ -622,6 +614,26 @@
       "ReferenceText": "Zoomed Out Angle",
       "TranslatedText": "Угол при отдалении"
     },
+    "h782c3c33g9b20g461cg9893g8ec4eb2d36b1": {
+      "ReferenceText": "Message Sound",
+      "TranslatedText": "Звук сообщения"
+    },
+    "hb19e37acgd289g4ba3gb79ega89bab6ff0cc": {
+      "ReferenceText": "Plays a sound effect when a message is received, so as to make it easier to notice.",
+      "TranslatedText": "Проигрывает звуковой эффект при получении сообщения в чате."
+    },
+    "hc716b8ecg48f5g4339g97a0g5a67c7beccc8": {
+      "ReferenceText": "Sound 1 (Click)",
+      "TranslatedText": "Звук 1 (Щелчок)"
+    },
+    "h49230cc3g7479g4139gb8e7ga5b6977f1149": {
+      "ReferenceText": "Sound 2 (High-pitched click)",
+      "TranslatedText": "Звук 2 (Высокотональный щелчок)"
+    },
+    "h7bad9beeg9f1ag45e1gaa33gf655c350e702": {
+      "ReferenceText": "Sound 3 (Synth)",
+      "TranslatedText": "Звук 3 (Синтезатор)"
+    },
     "h1900a04ag7611g4d34g8975g89a0dac84c56": {
       "ReferenceText": "Displays all Epic Encounters Artifacts.",
       "TranslatedText": "Отображает все Артефакты Epic Encounters"
@@ -694,9 +706,17 @@
       "ReferenceText": "AP Preservation",
       "TranslatedText": "Сохраненные ОД"
     },
+    "hda7841f9g592eg4108g8136g0e7ea70d894b": {
+      "ReferenceText": "Absorbed Damage",
+      "TranslatedText": "Поглощенный урон"
+    },
     "h6f3a9d1bg8c7eg4b52ga9d3ge7c1f4b2a8d6": {
       "ReferenceText": "Critical Hits & Dodges",
       "TranslatedText": "Крит. удары & уклонения"
+    },
+    "hc46f275cg7773g41cbg97b0ge06ca77197e3": {
+      "ReferenceText": "Deaths",
+      "TranslatedText": "Смерти"
     },
     "h68096433g8e54g4a81g9894g4be5096d2cdc": {
       "ReferenceText": "Feature Not Enabled",
@@ -774,9 +794,25 @@
       "ReferenceText": "Adaptation",
       "TranslatedText": "Adaptation"
     },
+    "h15b66875g9270g44d0gb81fgc45670b22652": {
+      "ReferenceText": "Add",
+      "TranslatedText": "Добавить"
+    },
+    "h0f3dda4bgba2ag4debg96c4gf98b471a35e4": {
+      "ReferenceText": "Add entry",
+      "TranslatedText": "Добавить"
+    },
     "ha588e93ag94d4g4b21gbd50g4863aea40d21": {
       "ReferenceText": "Aerotheurge",
       "TranslatedText": "Аэротеургия"
+    },
+    "h914a85edg6909g48a2gad96g0a7b8d9dcbe1": {
+      "ReferenceText": "All",
+      "TranslatedText": "Все"
+    },
+    "h8b906121g47deg4978g81c2g25c628412cbd": {
+      "ReferenceText": "Alphabetic",
+      "TranslatedText": "По алфавиту"
     },
     "hff7beb36g46fbg40d9gb13cg2f8680af5b06": {
       "ReferenceText": "Always",
@@ -817,6 +853,10 @@
     "h29f2c933gb1a3g4f4ag89d4gcca71ffeba51": {
       "ReferenceText": "Artifacts",
       "TranslatedText": "Артефакты"
+    },
+    "hab2af494gdd0dg4a3agacc7g7b2f6ed289c5": {
+      "ReferenceText": "Automatic",
+      "TranslatedText": "Автоматически"
     },
     "h7f4d1a8egfe38g4a39gb104g57738c21fd93": {
       "ReferenceText": "Axe",
@@ -869,6 +909,10 @@
     "h42bb0e3cgc574g4f49gbe27gbbba9ecd3ac1": {
       "ReferenceText": "Celestial",
       "TranslatedText": "Celestial"
+    },
+    "h1c31b68dgeff1g46fdgae89gf6c08830320a": {
+      "ReferenceText": "Center",
+      "TranslatedText": "Центр"
     },
     "h2e29d154g3de9g4a3fga340g6ac1ff21e1b3": {
       "ReferenceText": "Centurion",
@@ -973,6 +1017,10 @@
     "ha3f8b2c1g4d5eg4a7bgb8c9gf1e2d3c4b5a6": {
       "ReferenceText": "Damage",
       "TranslatedText": "Урон"
+    },
+    "h96cff512g4b2dg49bega13bg9f04dbcd72b3": {
+      "ReferenceText": "Date",
+      "TranslatedText": "Дата"
     },
     "h4edd0abfgf4b8g4e23gbc9cg8114fe650234": {
       "ReferenceText": "Decrement",
@@ -1174,6 +1222,10 @@
       "ReferenceText": "Info",
       "TranslatedText": "Информация"
     },
+    "h32aa040fg9eecg4437gaa33g8b89393ed91a": {
+      "ReferenceText": "Ingredients",
+      "TranslatedText": "Ингредиенты"
+    },
     "haf50e434g26ecg44b2ga0a4gf24ec486c7e5": {
       "ReferenceText": "Interact",
       "TranslatedText": "Взаимодейств."
@@ -1188,7 +1240,7 @@
     },
     "h543a5832g1c08g4c3eg9e21g9ee1414c9941": {
       "ReferenceText": "Item Slot",
-      "TranslatedText": "Слот предмета"
+      "TranslatedText": "Слот"
     },
     "he903ca90ga133g427dgaec0g67aa6bba06fc": {
       "ReferenceText": "Items",
@@ -1270,13 +1322,29 @@
       "ReferenceText": "Mace",
       "TranslatedText": "Булава"
     },
+    "hca66322agafb6g4525g8bcfg694d1565c57e": {
+      "ReferenceText": "Magical",
+      "TranslatedText": "Магич."
+    },
+    "he34c158cg6a25g471fg8866g8d9b9583d78e": {
+      "ReferenceText": "Mainhand",
+      "TranslatedText": "Основная рука"
+    },
     "h1b456c73gd007g49acgab1eg66475ca108d2": {
       "ReferenceText": "Masterworked",
-      "TranslatedText": "Masterworked"
+      "TranslatedText": "Улучшено"
     },
     "h6ac3a705g41f6g43d9g9d45ge53900932b94": {
       "ReferenceText": "Meditate",
       "TranslatedText": "Медитация"
+    },
+    "h09acaf2cg8298g41f4ga78dg16c30e9adf06": {
+      "ReferenceText": "Middle Left",
+      "TranslatedText": "По центру слева"
+    },
+    "hdd93bad2g8657g470ag95f3gaa828f7b5537": {
+      "ReferenceText": "Middle Right",
+      "TranslatedText": "По центру справа"
     },
     "h336ff240ga7a7g46b9g97e3g8a671d9206b3": {
       "ReferenceText": "Minimap",
@@ -1324,7 +1392,7 @@
     },
     "h22852a75g8a17g410cgbd3fg5f0c5a8ced5e": {
       "ReferenceText": "None",
-      "TranslatedText": "Никакой"
+      "TranslatedText": "Нет"
     },
     "hc2b715dfgf2a2g4ea3g8691gbc66ca160a1d": {
       "ReferenceText": "Notifications",
@@ -1337,6 +1405,10 @@
     "h540c1336g27b1g4382gb911g8adced234ee6": {
       "ReferenceText": "Off",
       "TranslatedText": "Откл."
+    },
+    "h43aedb3bg299fg4337ga31fg2ed667483f11": {
+      "ReferenceText": "Offhand",
+      "TranslatedText": "Левая рука"
     },
     "h80e38523g223ag4562g9957g3fafce45a084": {
       "ReferenceText": "On",
@@ -1357,6 +1429,10 @@
     "hbb33eea8g0ce7g4bbcga719gc5c4e7811d4a": {
       "ReferenceText": "Overhead",
       "TranslatedText": "Нимб"
+    },
+    "h2b8070d4g238ag4064g807bg399db846c484": {
+      "ReferenceText": "Party Members",
+      "TranslatedText": "Члены отряда"
     },
     "h63ede9d0g0e86g4079ga81eg9ad76eb5c6df": {
       "ReferenceText": "Paste",
@@ -1466,6 +1542,10 @@
       "ReferenceText": "Robes",
       "TranslatedText": "Плащи"
     },
+    "h2bd7eaecg00fag4a26g945dga78b431688e0": {
+      "ReferenceText": "Runes",
+      "TranslatedText": "Руны"
+    },
     "he007d2e4gc918g475cgbca9g7edc91ad34ab": {
       "ReferenceText": "SP",
       "TranslatedText": "ОИ"
@@ -1505,6 +1585,18 @@
     "h3d0006a6g5449g47fdg91d6g2920c42ea0f3": {
       "ReferenceText": "Shield",
       "TranslatedText": "Щит"
+    },
+    "h90d55750g725fg4980gb048g03ef18af8079": {
+      "ReferenceText": "Shift+Click",
+      "TranslatedText": "Shift+клик"
+    },
+    "h86da6b32g7b2cg42a8gb694g8880663dd9e5": {
+      "ReferenceText": "Show by default",
+      "TranslatedText": "Показывать по умолчанию"
+    },
+    "h5ecce569g84c2g466eg923fg262f3b6eb689": {
+      "ReferenceText": "Show when holding Shift",
+      "TranslatedText": "Показывать при удержании Shift"
     },
     "h7bf8da3bg45f2g4f23gab94g139d4205a6e6": {
       "ReferenceText": "Sitting",
@@ -1574,6 +1666,14 @@
       "ReferenceText": "Sword",
       "TranslatedText": "Меч"
     },
+    "h838a3463g5591g43ebg92eagda16f66495cd": {
+      "ReferenceText": "Tags",
+      "TranslatedText": "Тэги"
+    },
+    "h6d0736c9g574bg488eg8027g731140f8af91": {
+      "ReferenceText": "Talents",
+      "TranslatedText": "Таланты"
+    },
     "h48e0051bg2cc7g4ef2gbea8gbe8152ee6413": {
       "ReferenceText": "Team Pinewood",
       "TranslatedText": "Team Pinewood"
@@ -1585,6 +1685,10 @@
     "h921639b1g5656g4eafg9c4dg735bda9ba283": {
       "ReferenceText": "Tooltips",
       "TranslatedText": "Подсказки"
+    },
+    "hf6bdf5f4g2efag48b7g85f0g04cf5bd9aef4": {
+      "ReferenceText": "Trade",
+      "TranslatedText": "Торговля"
     },
     "hc9fdc733gd227g4b1ega50egabad80fa56c3": {
       "ReferenceText": "Two-handed",
@@ -1976,11 +2080,11 @@
     },
     "hb6222658gfc63g4d1ag8c41g71f86ef5ec99": {
       "ReferenceText": "Spanish translation by AquaVXI",
-      "TranslatedText": "Перевод на испанский от AquaVXI"
+      "TranslatedText": "Перевод на испанский от Anacronica & AquaVXI"
     },
     "hf25b230cg35fbg4142g8b49g40c4989cae08": {
-      "ReferenceText": "Special thanks to Ameranth & Elric, Norbyte, all Cathes (Cathe, Bun, JoienReid), Derpy Moa, Clibanarius, AQUACORAL, Zares, and the entire Epic Encounters community",
-      "TranslatedText": "Особенная благодарность Ameranth & Elric, Norbyte, all Cathes (Cathe, Bun, JoienReid), Derpy Moa, Clibanarius, AQUACORAL, Zares, и всему сообществу Epic Encounters"
+      "ReferenceText": "Special thanks to Ameranth & Elric, Norbyte, all Cathes (Cathe, Bun, JoienReid), Derpy Moa, William Findlay, Clibanarius, AQUACORAL, Zares, and the entire Epic Encounters community",
+      "TranslatedText": "Особенная благодарность Ameranth & Elric, Norbyte, all Cathes (Cathe, Bun, JoienReid), Derpy Moa, William Findlay, Clibanarius, AQUACORAL, Zares, и всему сообществу Epic Encounters."
     },
     "h10e67f1agfadcg40d5ga31ag0cbbe61c180b": {
       "ReferenceText": "Tip of the day",
@@ -2026,6 +2130,14 @@
       "ReferenceText": "Allows you to check all your equipped items while in the quest rewards UI.",
       "TranslatedText": "Позволяет осматривать экипированные предметы во время получения награды."
     },
+    "h62eac265g3077g4bfagb51fgf40933019e5c": {
+      "ReferenceText": "Always One Row",
+      "TranslatedText": "Всегда в один ряд"
+    },
+    "h39a3c873g5a70g4abbgaaffgfc496bc17060": {
+      "ReferenceText": "Always Two Rows",
+      "TranslatedText": "Всегда в два ряда"
+    },
     "hf61f1a35g7ee7g4b79g8728g9a278d2522b0": {
       "ReferenceText": "Area Transition Label Duration",
       "TranslatedText": "Длит. отобр. названия локации"
@@ -2040,7 +2152,7 @@
     },
     "he0bb8817g7c40g4572g9170gce3d351dc753": {
       "ReferenceText": "Automatically and instantly identify items whenever they are generated.<br>'With enough Loremaster' uses the highest Loremaster of all player characters, regardless of party.",
-      "TranslatedText": "Автоматическое опознавание предметов при их получении.<br>При варианте \"С достаточным знанием легенд\" используется наибольшее значение среди всех персонажей, вне зависимости от их группы."
+      "TranslatedText": "Автоматическое опознавание предметов при их получении.<br>При варианте \"С достаточным знанием легенд\" используется наибольшее значение среди всех персонажей, вне зависимости от их отряда."
     },
     "hb74bc767gb91ag4a4cg9d9cg4c574397046c": {
       "ReferenceText": "Causes EpicEncounters.IsLoaded() call to return false even if EE Core is enabled.",
@@ -2073,6 +2185,10 @@
     "h262d04a1g16d3g4dabg8f01gd68a6b25efc7": {
       "ReferenceText": "Controls the default position of the Examine menu when it is opened.",
       "TranslatedText": "Задает положение меню \"Осмотреть\" при открытии."
+    },
+    "ha1cc9034gaa0dg4c0cgab91gef86d36858a8": {
+      "ReferenceText": "Controls the delay for simple tooltips to appear while hovering over UI elements.<br><br>Default is 0.5s.",
+      "TranslatedText": "Задает задержку отображения подсказок при наведении на элементы интерфейса.<br><br>По умолчанию 0.5с."
     },
     "hb8f2e390g2811g4df4gb9fdg3661092ef520": {
       "ReferenceText": "Controls the delay for simple tooltips to appear while hovering over objects in the world.<br><br>Default is 0.5s.",
@@ -2262,10 +2378,6 @@
       "ReferenceText": "Logs AI scoring to the console.",
       "TranslatedText": "Logs AI scoring to the console."
     },
-    "h3315b640gf25bg45eag8afbgde0e87cba2f5": {
-      "ReferenceText": "Message Sound",
-      "TranslatedText": "Звук сообщения"
-    },
     "h832b19aege182g49acgb536gfa969d7669b3": {
       "ReferenceText": "Multiplies the duration of status overheads.<br><br>Default is 1.",
       "TranslatedText": "Множитель длительности отображения всплывающего над персонажами текста.<br><br>По умолчанию 1."
@@ -2289,10 +2401,6 @@
     "h7d635871g9febg4ee3gbca9g2cedbf770d1e": {
       "ReferenceText": "Overhead Text Size",
       "TranslatedText": "Размер всплывающего текста"
-    },
-    "hce85d2d7g4957g4a29g8962gb4d42f693e1a": {
-      "ReferenceText": "Plays a sound effect when a message is received, so as to make it easier to notice.",
-      "TranslatedText": "Проигрывает звук при получении сообщения, чтобы его проще было заметить."
     },
     "hafbe381ag6da6g4760gb278g1b6c5a36f530": {
       "ReferenceText": "Save/Load Sorting",
@@ -2357,6 +2465,10 @@
     "hcda03853g5322g48e6gb8d2g37a87a295fef": {
       "ReferenceText": "Shows the keyboard hotkeys for custom actions.",
       "TranslatedText": "Показывает горячие клавиши для настраиваемых действий."
+    },
+    "h38fc032eg7ca4g44edg8a59g8e5a0cf09478": {
+      "ReferenceText": "Simple Tooltip Delay (UI)",
+      "TranslatedText": "Задержка подсказок(интерфейс)"
     },
     "h8f7f66d4g1806g478agb229g3f36b527d44d": {
       "ReferenceText": "Simple Tooltip Delay (World)",
@@ -2590,13 +2702,21 @@
       "ReferenceText": "Improved Keyword Color Contrast",
       "TranslatedText": "Улучшенный контраст цвета"
     },
+    "h01593888g2003g4c04g8a69g1b02ea6ae107": {
+      "ReferenceText": "Reset icon",
+      "TranslatedText": "Сбросить иконку"
+    },
+    "hbaa52d27g137eg4101gb6a8gcba7fc222552": {
+      "ReferenceText": "Set icon...",
+      "TranslatedText": "Установить иконку..."
+    },
     "h86148d3fg72feg42b1gacc8g8f1b57d5f975": {
       "ReferenceText": "Highlight empty container slots",
       "TranslatedText": "Подсвечивать пустые ячейки контейнеров"
     },
     "h9f74c097g9888g4f33gb296gd6286d108329": {
       "ReferenceText": "If enabled, hovering over empty slots in the container inventory UI will highlight them. This setting is purely cosmetic, and is intended to make the container UI consistent with how the party inventory UI behaves.",
-      "TranslatedText": "Если включено, пустые ячейки контейнеров в инвентаре группы будут подсвечиваться при наведении мышкой. Исключительно косметический эффект для соответствия поведения инвентаря группы и контейнеров."
+      "TranslatedText": "Если включено, пустые ячейки контейнеров в инвентаре отряда будут подсвечиваться при наведении мышкой. Исключительно косметический эффект для соответствия поведения инвентаря отряда и контейнеров."
     },
     "hea8fd41ag8885g40b0g8466gb6a63d91863a": {
       "ReferenceText": "Default Tab",
@@ -2634,13 +2754,21 @@
       "ReferenceText": "This feature requires a special version of the script extender:<br>%s",
       "TranslatedText": "Эта функция требует особую версию script extender:<br>%s"
     },
+    "hb6cd5759g32d7g4bcag8808g0d46643d48dc": {
+      "ReferenceText": "Delay turn",
+      "TranslatedText": "Отложить ход"
+    },
+    "hfa03eb8cgcea2g4cb3g9584gf849f2b12a4f": {
+      "ReferenceText": "In combat, delays your active character's turn.",
+      "TranslatedText": "В бою, откладывает ход персонажа."
+    },
     "h20643acfg8b9fg46ccg8039g253dd6e02788": {
       "ReferenceText": "%s - Lvl %d",
       "TranslatedText": "%s - Ур %d"
     },
     "h08dbc3efgf409g4a96g9d3bge907e2638a9a": {
       "ReferenceText": "Controls your Discord Rich Presence.<br><br>- Vanilla: unmodified; shows current map name and multiplayer status.<br>- Overhaul: displays the major overhaul being used (ex. \"Epic Encounters 2\") and party level.<br>- Custom: allows you to freely set both lines using the text boxes below.",
-      "TranslatedText": "Настройка детализированного статуса в Discord.<br><br>- Ванилла: по умолчанию, отображает текущую локацию и статус мультиплеера.<br>- Overhaul: отображает используемый глобальный мод (например, \"Epic Encounters 2\") и уровень группы.<br>- Пользовательский: позволяет вам самостоятельно настроить отображаемый текст (Строка 1, 2)."
+      "TranslatedText": "Настройка детализированного статуса в Discord.<br><br>- Ванилла: по умолчанию, отображает текущую локацию и статус мультиплеера.<br>- Overhaul: отображает используемый глобальный мод (например, \"Epic Encounters 2\") и уровень отряда.<br>- Пользовательский: позволяет вам самостоятельно настроить отображаемый текст (Строка 1, 2)."
     },
     "hed5f3515g0bcdg4e22ga774gb2221e6b308f": {
       "ReferenceText": "Custom Line 1",
@@ -2722,11 +2850,11 @@
       "ReferenceText": "%s: Champion",
       "TranslatedText": "%s: Champion"
     },
-    "hb7ca1bb4g9911g4d08gafabgdbc9f8762c5e": {
+    "h96b347e8g8044g4f64ga0f5gad88b6e6f204": {
       "ReferenceText": "%s: Conqueror",
       "TranslatedText": "%s: Conqueror"
     },
-    "h96b347e8g8044g4f64ga0f5gad88b6e6f204": {
+    "hb7ca1bb4g9911g4d08gafabgdbc9f8762c5e": {
       "ReferenceText": "%s: Conqueror",
       "TranslatedText": "%s: Conqueror"
     },
@@ -2742,11 +2870,11 @@
       "ReferenceText": "%s: Falcon",
       "TranslatedText": "%s: Falcon"
     },
-    "hcef1a00bg41a1g4afagade1gca98b9906f14": {
+    "h63ae98ebg0fcbg49fbg877dg957622cdf46c": {
       "ReferenceText": "%s: Falcon",
       "TranslatedText": "%s: Falcon"
     },
-    "h63ae98ebg0fcbg49fbg877dg957622cdf46c": {
+    "hcef1a00bg41a1g4afagade1gca98b9906f14": {
       "ReferenceText": "%s: Falcon",
       "TranslatedText": "%s: Falcon"
     },
@@ -2762,11 +2890,11 @@
       "ReferenceText": "%s: Guardsmen",
       "TranslatedText": "%s: Guardsmen"
     },
-    "hf6eb07b9ga55cg4954g97c3gad49be926b0a": {
+    "hd606a082g2984g4b6bg976eg155d5613b92a": {
       "ReferenceText": "%s: Hatchet",
       "TranslatedText": "%s: Hatchet"
     },
-    "hd606a082g2984g4b6bg976eg155d5613b92a": {
+    "hf6eb07b9ga55cg4954g97c3gad49be926b0a": {
       "ReferenceText": "%s: Hatchet",
       "TranslatedText": "%s: Hatchet"
     },
@@ -2798,11 +2926,11 @@
       "ReferenceText": "%s: Scorpion",
       "TranslatedText": "%s: Scorpion"
     },
-    "h0f95f877gfddfg459eg8113geb4dd8f316a8": {
+    "hc608e22eg5881g4020ga070g8e820c8ea451": {
       "ReferenceText": "%s: Tiger",
       "TranslatedText": "%s: Tiger"
     },
-    "hc608e22eg5881g4020ga070g8e820c8ea451": {
+    "h0f95f877gfddfg459eg8113geb4dd8f316a8": {
       "ReferenceText": "%s: Tiger",
       "TranslatedText": "%s: Tiger"
     },
@@ -3018,6 +3146,18 @@
       "ReferenceText": "While held when in dialogue, options will automatically be picked according to the \"Fast-forward Strategy\" setting.",
       "TranslatedText": "При удержании клавиши в диалоге, будут автоматически выбираться варианты ответов, в зависимости от \"Настройки ускорения диалогов\"."
     },
+    "ha8a2bad0gddadg4a92ga719gf1a688511678": {
+      "ReferenceText": "It's Epip's Anniversary today! Party mode will be on today; watch out for mischievous shenanigans!",
+      "TranslatedText": "Сегодня очередная годовщина Epip! Включен режим вечеринки: остерегайтесь озорных проделок!"
+    },
+    "h63ffc273ga432g42ebga967g68305f09a451": {
+      "ReferenceText": "It's Epiparty time!",
+      "TranslatedText": "Время Epip вечеринки!"
+    },
+    "hdc84c8f0g3b0ag48d5g83e3gaa2f4acbd6bd": {
+      "ReferenceText": "Shift+click to only use your free movement.",
+      "TranslatedText": "Shift+клик чтобы использовать только бесплатное передвижение."
+    },
     "h2883c225g0406g48ffg8c39g1439bdf66f38": {
       "ReferenceText": "%s<br>Reason:<br>%s",
       "TranslatedText": "%s<br>Причина:<br>%s"
@@ -3094,6 +3234,58 @@
       "ReferenceText": "Extracted runes for %s Splinters.",
       "TranslatedText": "Руны извлечены за %s осколков."
     },
+    "h70a24743g4647g4003g9addgc24bf8703a55": {
+      "ReferenceText": "\"End turn\" hold duration",
+      "TranslatedText": "\"Конец хода\": длительность удержания"
+    },
+    "hfea3ab31g5b1cg4508ga289g6433090aee2e": {
+      "ReferenceText": "Duration in seconds that the \"End turn\" keybind must be held for to end the turn. Set to 0 to disable.",
+      "TranslatedText": "Время в секундах, необходимое для окончания хода, при удержании соответсвующей клавиши. Поставьте 0, чтобы отключить."
+    },
+    "hb6429fe0gcd7bg4453gb7b4g5fae218ca177": {
+      "ReferenceText": "Apply Loadout",
+      "TranslatedText": "Применить шаблон"
+    },
+    "h8f894aefgaf17g492eg8294gb16bbd0ac3cc": {
+      "ReferenceText": "Are you sure? This will replace all of this row's skills/items!",
+      "TranslatedText": "Вы уверены? Это перезапишет все способности/предметы на этой панели!"
+    },
+    "h13f894c2g6856g4630gab09g52860a7bcc53": {
+      "ReferenceText": "Clear row",
+      "TranslatedText": "Очистить панель"
+    },
+    "he7bcafb3gaa7dg4b0bga0d9g63dcdcc2aec5": {
+      "ReferenceText": "Create group...",
+      "TranslatedText": "Создать группу..."
+    },
+    "h81739a49g92bfg4507ga6dagfe219c747e1c": {
+      "ReferenceText": "Name this row loadout:",
+      "TranslatedText": "Назовите этот шаблон "
+    },
+    "h8b1f7c4bg61e9g49bagb791gf907d40f11d9": {
+      "ReferenceText": "Remove unmemorized spells",
+      "TranslatedText": "Убрать навыки не в памяти"
+    },
+    "h600fe11bg406fg4714g83d3gad0d30616017": {
+      "ReferenceText": "Save Loadout",
+      "TranslatedText": "Сохранить шаблон"
+    },
+    "h44e4ad2fg13e9g4f1aga10cg5fac200f82fd": {
+      "ReferenceText": "Saved Loadouts...",
+      "TranslatedText": "Сохраненные шаблоны..."
+    },
+    "h528bebc9g5ab4g4e02g9e66ga97cefd7b8d7": {
+      "ReferenceText": "Shift slots to the left",
+      "TranslatedText": "Сместить ячейки влево"
+    },
+    "he30cbf0fg3c2eg433cg9750g3ced1cd9da80": {
+      "ReferenceText": "Shift slots to the right",
+      "TranslatedText": "Сместить ячейки вправо"
+    },
+    "hd5ec1b49g8624g4a2eg8927gb7a5f911348d": {
+      "ReferenceText": "—— Saved Loadouts ——",
+      "TranslatedText": "—— Сохраненные шаблоны ——"
+    },
     "h3edeba4cg45a9g46f9g8c02g85e9ff956909": {
       "ReferenceText": "Click and hold to drag.",
       "TranslatedText": "Нажмите и удерживайте для переноса."
@@ -3154,6 +3346,18 @@
       "ReferenceText": "Toggled extra bars visibility on.",
       "TranslatedText": "Видимость дополнительных панелей вкл."
     },
+    "h2c0b1e36g9861g428fgb00fgfc4150878def": {
+      "ReferenceText": "Enter a new name for the item:",
+      "TranslatedText": "Введите новое название для предмета:"
+    },
+    "hd65ba8b1gc15dg4cd8gb47cgff75f50f3a4e": {
+      "ReferenceText": "Rename Item",
+      "TranslatedText": "Переименовать предмет"
+    },
+    "ha09bd76egd8d2g4d25gad02gfc1cc87f3e3e": {
+      "ReferenceText": "Rename...",
+      "TranslatedText": "Переименование..."
+    },
     "h1193ef69g784ag4286ga539g154b40c7db32": {
       "ReferenceText": "Epip does not currently support local co-op. Most features will not work correctly or only work for the first player. It is recommended to disable the mod.",
       "TranslatedText": "Epip на данный момент не поддерживает локальный кооператив. Большинство функций не будут нормально работать, или будут работать только для первого игрока. Рекомендуется отключить мод."
@@ -3194,6 +3398,14 @@
       "ReferenceText": "Show keyboard Navigation Bar",
       "TranslatedText": "Показать панель навигации клавиатуры"
     },
+    "hb98d5bd4g800cg4d76gb941g7c3c59bd9553": {
+      "ReferenceText": "Show overhead health bars",
+      "TranslatedText": "Показать полоски здоровья персонажей"
+    },
+    "he085d18bge863g4bf2ga811g562dcc358d76": {
+      "ReferenceText": "While held, shows health bars and Battered/Harried amounts over the heads of characters in combat.",
+      "TranslatedText": "При удержании, показывает количество здоровья и стаков Battered/Harried над персонажами в бою."
+    },
     "hd15285dag87d6g450cg8f17gd663d87a474e": {
       "ReferenceText": "Chain/Unchain",
       "TranslatedText": "Сгруппировать"
@@ -3233,6 +3445,10 @@
     "h7b5b3f77gecb7g400cgafedg1be1b2227264": {
       "ReferenceText": "Weapons & Accessories First",
       "TranslatedText": "Снач. оружие и аксессуары"
+    },
+    "hf8b6a329g25ecg4386g9c9cg6b5596b1b016": {
+      "ReferenceText": "Immune to %s",
+      "TranslatedText": "Иммунитет к %s"
     },
     "h41f3c758g87e9g4caegb1eeg5e324bd1564a": {
       "ReferenceText": "If enabled, the Quick Examine UI will show the skills of player characters and their cooldowns.",
@@ -3394,6 +3610,14 @@
       "ReferenceText": "Show potions, scrolls & grenades",
       "TranslatedText": "Показывать зелья, свитки и гранаты"
     },
+    "ha7c2e4d1g3b8fg4e2dg91a5g5d6f8b3c2e07": {
+      "ReferenceText": "Stealing...",
+      "TranslatedText": "Кража..."
+    },
+    "h4a3e7b12g8c5fg4d1aga2b4g6f9e01d3c7a8": {
+      "ReferenceText": "Stolen goods.",
+      "TranslatedText": "Украденные предметы."
+    },
     "h920ae542ga390g42d7g8cd3g0cb24794c3bb": {
       "ReferenceText": "Are you sure you want to delete the \"%s\" menu?",
       "TranslatedText": "Вы уверены, что хотите удалить меню \"%s\"?"
@@ -3423,8 +3647,8 @@
       "TranslatedText": "Определяет количество слотов в меню."
     },
     "h6545fd7fg9919g4e82gb9c3g598cfbc9e4fa": {
-      "ReferenceText": "Determines the contents of the new menu.<br>- Hotbar: slots are automatically filled with the contents of the character's hotbar.<br>- Custom: slots must be manually configured.",
-      "TranslatedText": "Определяет вариант нового меню.<br>- Панель быстр. доступа: слоты заполняются в соответствии с панелью быстрого доступа.<br>- Пользовательский: слоты настраиваются вручную"
+      "ReferenceText": "Determines the contents of the new menu.<br>- Hotbar: slots are automatically filled with the contents of the character's hotbar.<br>- Party Members: slots allow switching between party members and chaining them (via shift-click or right trigger + A).<br>- Custom: slots must be manually configured and can hold skills, items or Epip keybinds.",
+      "TranslatedText": "Определяет вариант нового меню.<br>- Панель быстр. доступа: слоты заполняются в соответствии с панелью быстрого доступа.<br>- Члены отряда: слоты позволяют сгруппировывать и переключаться между членами группы (с помощью shift+клик или правый триггер +А).<br>- Пользовательский: слоты настраиваются вручную."
     },
     "h68a39633g3fa6g4ad8gb86eg7efeeaa768b8": {
       "ReferenceText": "Determines the hotbar slot for the menu's slots to start.<br>For reference, the keyboard + mouse Hotbar UI can show up to 29 slots per row.",
@@ -3472,11 +3696,11 @@
     },
     "ha60bb03egff09g41bfg8d51gb512877729c4": {
       "ReferenceText": "Radial Menus: Next Menu",
-      "TranslatedText": "Круговое меню: Следующее"
+      "TranslatedText": "Круговое меню: следующее"
     },
     "h692c89c9g7ce4g42e4g8c52ge027ea83f186": {
       "ReferenceText": "Radial Menus: Previous Menu",
-      "TranslatedText": "Круговое меню: Предыдущее"
+      "TranslatedText": "Круговое меню: предыдущее"
     },
     "hba173410g9d70g4a7fg9fdbg23ba719d69c7": {
       "ReferenceText": "Right-click a slot to edit it.",
@@ -3497,6 +3721,22 @@
     "h5a5a16c8g1423g4e47g9b18g1c75d9984a92": {
       "ReferenceText": "Use the \"+\" button to create radial menus.",
       "TranslatedText": "Используйте клавишу \"+\", чтобы создать меню."
+    },
+    "h08add932gbacfg40f3gb5c9gddcc128292a1": {
+      "ReferenceText": "If enabled, the Player Portraits UI will become scrollable with the mouse wheel and a scrollbar, if the party has >4 members.",
+      "TranslatedText": "Если включено, интерфейс портретов игроков можно будет пролистывать с помощью колесика мыши и полосы прокрутки, если в отряде более 4 персонажей."
+    },
+    "h10f51403g805eg4cabgadefge1cd8c871ad2": {
+      "ReferenceText": "Scrollable Player Portraits",
+      "TranslatedText": "Прокрутка портретов"
+    },
+    "hbef529beg5c9dg464egb966g676113fa5c93": {
+      "ReferenceText": "If enabled, the player portraits in the Trade UI will become scrollable with the mouse wheel and scroll buttons, if the party has >4 members.",
+      "TranslatedText": "Если включено, портреты игроков в меню торговли можно будет прокручивать с помощью колесика мыши и кнопок прокрутки, если в отряде более 4 персонажей."
+    },
+    "h59acab52g8aaag4c27g879agdeae0a10a921": {
+      "ReferenceText": "Scrollable Trade UI Player Portraits",
+      "TranslatedText": "Прокрутка портретов в торговле"
     },
     "hfa698acbg0d00g4441g833eg48ecf14fc04f": {
       "ReferenceText": "Select a skill.",
@@ -3576,7 +3816,7 @@
     },
     "ha5eb7b58g616bg419fgaa8bg7e4a0731c261": {
       "ReferenceText": "Epip's anniversary is celebrated on the 1st of April with various special features.",
-      "TranslatedText": "На годовщину Epip, которая отмечается 1 апреля, также добавляется и несколько особенных функций."
+      "TranslatedText": "На годовщину Epip, которая отмечается 1 апреля, также добавляется и несколько особых функций."
     },
     "h89864b53g6c80g4beegbef4g525cda3cbef0": {
       "ReferenceText": "Hold shift while clicking on \"Options\" in the pause menu to open the Epip settings menu directly.",
@@ -3624,7 +3864,7 @@
     },
     "hb57564f8g68bag4e0bgaa33g15e2f6635231": {
       "ReferenceText": "Right-click a Hotbar row to save & load loadouts, clear rows, or shift groups of slots around.",
-      "TranslatedText": "Через правый клик на панель быстрого доступа можно сохранять шаблоны способностей, очищать целые ряды и смещать целые группы слотов способностей."
+      "TranslatedText": "Через правый клик на панель быстрого доступа можно сохранять шаблоны способностей, очищать ряды и смещать целые группы слотов способностей."
     },
     "h388c53d5g04b6g4f6cg9a05gdd6c3439f55c": {
       "ReferenceText": "Right-click an equipped item in the character sheet and select \"%s\" to browse items that can go in that slot.",
@@ -3726,6 +3966,10 @@
       "ReferenceText": "Cannot equip.",
       "TranslatedText": "Нельзя экипировать."
     },
+    "h86005331g3694g4492gab07geb96283d7c2a": {
+      "ReferenceText": "From %s:",
+      "TranslatedText": "От %s:"
+    },
     "h3e106820ge677g4e64gae9fgf308a5c93b43": {
       "ReferenceText": "Moving here would exit combat.",
       "TranslatedText": "Передвинувшись сюда, персонаж выйдет из боя."
@@ -3808,11 +4052,15 @@
     },
     "h1a027d33g636fg4a2dga363gfc9f755c6c93": {
       "ReferenceText": "Keywords & Misc.",
-      "TranslatedText": "Прочие характеристики"
+      "TranslatedText": "Основы и характеристики"
     },
     "h4978bb6fg7904g44ccg912fgc6ae2897f3d8": {
       "ReferenceText": "Player Portraits Overrides",
       "TranslatedText": "Нововведения в портретах персонажей"
+    },
+    "h71cba66dge826g4b2egac1bg77f5e5d9a577": {
+      "ReferenceText": "Stats & Misc.",
+      "TranslatedText": "Прочие характеристики"
     },
     "hdeef5528gca68g4566g9af5gc53982dd1366": {
       "ReferenceText": "The following settings control Epip's UI file overrides. Disabling these allows other mods's overrides to be used instead, but will make some of Epip's functionalities related to that UI unavailable.",
@@ -3938,9 +4186,13 @@
       "ReferenceText": "Dragging %s items",
       "TranslatedText": "Переносится %s предм."
     },
+    "he240e14bgc6eag4204g8d56g0e3ac32a7e58": {
+      "ReferenceText": "Drop Items",
+      "TranslatedText": "Выбросить"
+    },
     "h9582c7b8geff7g40cbg9276g6afac3ab2ee3": {
       "ReferenceText": "If enabled, multi-select controls will be available for the party inventory UI.\n\nUse Ctrl+Click to select/deselect items. If at least one item is selected, Shift+Click will select a range of items.\n\nRight-click selected items to access a context menu with operations, or drag and drop them to inventory slots, player inventory tabs, or container items to move them.",
-      "TranslatedText": "Если включено, вам будет доступен множественный выбор в инвентаре группы.\n\nИспользуйте Ctrl+клик чтобы отмечать предметы. Если выбран как минимум один предмет, сочетанием Shift+клик можно выбрать все предметы в диапазоне.\n\nВ ПКМ меню появятся новые функции для быстрой работы с предметами и также вы можете просто перемещать отмеченные предметы с помощью мыши в контейнеры, рюкзаки."
+      "TranslatedText": "Если включено, вам будет доступен множественный выбор в инвентаре отряда.\n\nИспользуйте Ctrl+клик чтобы отмечать предметы. Если выбран как минимум один предмет, сочетанием Shift+клик можно выбрать все предметы в диапазоне.\n\nВ ПКМ меню появятся новые функции для быстрой работы с предметами и также вы можете просто перемещать отмеченные предметы с помощью мыши в контейнеры, рюкзаки."
     },
     "h74611874g72f2g4e23g8ae3g0200019466fe": {
       "ReferenceText": "Mark as wares",
@@ -3964,7 +4216,7 @@
     },
     "h51a61f00g9350g4a6eg943bg340d01c6b8a4": {
       "ReferenceText": "Store on Lady Vengeance",
-      "TranslatedText": "Отправить на Госпожу Месть"
+      "TranslatedText": "Оставить на \"Госпоже Мести\""
     },
     "h44c561a7g4b32g4e52ga47fg00e32a6f82fc": {
       "ReferenceText": "Toggle Item Selection",
@@ -4027,16 +4279,16 @@
       "TranslatedText": "Пользовательские скрипты позволят вам загружать ваши Lua скрипты без необходимости включать их в состав мода.<br>Полезно для быстрой модификации Epip, тестирования и читов."
     },
     "hc9cf6a7age288g4bd7gbfbag75c71c1969ae": {
-      "ReferenceText": "Enter the script's relative path with no extension.",
-      "TranslatedText": "Укажите путь к скрипту (без расширения)."
+      "ReferenceText": "Enter the script's relative path with no extension, or a folder path containing Shared.lua, Client.lua, and/or Server.lua scripts.",
+      "TranslatedText": "Укажите путь к скрипту (без расширения), либо путь к папке, содержащей файлы Shared.lua, Client.lua, и/или Server.lua."
     },
     "hb4f59492g1fdag4824gae84g0eb3c3d4527c": {
       "ReferenceText": "Put Lua scripts in the %s folder (relative to your savegames folder) and use the \"Add Script\" button to register and configure them. Custom Scripts load after Epip's, in top-to-bottom order, and are not synchronized between peers.<br>Use the checkboxes to toggle scripts, and the arrow buttons to set load order. A Lua reset or a save & reload is required to reload scripts.",
       "TranslatedText": "Поместите Lua скрипты в папку %s (в соответствии с вашей папкой сохранений) и используйте клавишу \"Добавить скрипт\" для его регистрации и настройки. Пользовательские скрипты загружаются после Epip, в порядке сверху вниз, и не синхронизируются.<br>Используйте галочки для переключения скриптов и стрелки для назначения порядка загрузки. Для перезагрузки скриптов необходимо сбросить Lua или сохранить и перезагрузить сохранение."
     },
     "h192d069eg0a8eg4a88g92cdg31d84fc06104": {
-      "ReferenceText": "There is no script at %s. Ensure you have placed the script in the correct folder.",
-      "TranslatedText": "Скрипт не найдет в %s. Убедитесь, что вы поместили скрипт в корректную папку."
+      "ReferenceText": "There is no script at %s nor a folder with that name. Ensure you have placed the script(s) in the correct folder.",
+      "TranslatedText": "Скрипт или папка не найдены в %s. Убедитесь, что вы поместили файлы в корректную папку."
     },
     "h58d447e9gf7e7g4299gbae7gbc1c9e70adda": {
       "ReferenceText": "Show Statuses",
@@ -4102,6 +4354,10 @@
       "ReferenceText": "Height",
       "TranslatedText": "Высота"
     },
+    "he7627dceg1317g4cf5g9114g5623ccb2c91a": {
+      "ReferenceText": "Lock Character",
+      "TranslatedText": "Закрепить персонажа"
+    },
     "h939f9996g8c0fg46dbg8d51g5816929f1387": {
       "ReferenceText": "Quick Examine",
       "TranslatedText": "Досье"
@@ -4146,6 +4402,10 @@
       "ReferenceText": "If enabled, containers with no items will shown.",
       "TranslatedText": "Если включено, пустые контейнеры будут отображаться."
     },
+    "h49bc9f8fga5abg4fd9g8435g752a08186863": {
+      "ReferenceText": "If enabled, equipment with inserted runes will be shown.",
+      "TranslatedText": "Если включено, будут отображаться предметы с экипированными рунами."
+    },
     "h05a441a6gbe67g46adg9053g4e553bbf229c": {
       "ReferenceText": "If enabled, items marked as wares will be shown.",
       "TranslatedText": "Если включено, отмеченные \"товарами\" предметы будут отображаться."
@@ -4153,6 +4413,10 @@
     "hda7ece02g6e5dg41a7gb4f7g62de6a4b3c1f": {
       "ReferenceText": "If enabled, items will also be searched recursively within containers.<br>%s",
       "TranslatedText": "Если включено, поиск будет затрагивать и предметы в контейнерах.<br>%s"
+    },
+    "hc4ae20b2ga3f9g4393gac8fg591e7e2986e3": {
+      "ReferenceText": "If enabled, only items within containers will be shown.",
+      "TranslatedText": "Если включено, будут отображаться только предметы в контейнерах."
     },
     "h8b035113g39eag49e6gae13g9a1de5375471": {
       "ReferenceText": "If enabled, the UI will be closed if you click anything in the world.",
@@ -4166,13 +4430,17 @@
       "ReferenceText": "Item Category",
       "TranslatedText": "Категория предмета"
     },
+    "h92793b1ag76e5g4b94ga417g50e41f56a8c7": {
+      "ReferenceText": "Only show items in containers",
+      "TranslatedText": "Показывать только предметы в контейнерах"
+    },
     "hf196badfg6c61g4bd5g91e8g7bfbf9874cbf": {
       "ReferenceText": "Quick Find",
       "TranslatedText": "Быстрый поиск"
     },
     "h6232b543g92dag4b65gac80g0d3f7e833f72": {
       "ReferenceText": "Quick Find is a UI that shows a customizable filtered view of the party inventory, opened using Ctrl+F by default.",
-      "TranslatedText": "В интерфейсе быстрого поиска можно просматривать инвентарь группы, с возможностью использования различных фильтров. По умолчанию открывается сочетанием Ctrl+F."
+      "TranslatedText": "В интерфейсе быстрого поиска можно просматривать инвентарь отряда, с возможностью использования различных фильтров. По умолчанию открывается сочетанием Ctrl+F."
     },
     "h3c90f954gcf43g4f24gab42gca440c18cdda": {
       "ReferenceText": "Quick Swap...",
@@ -4206,6 +4474,10 @@
       "ReferenceText": "Show Wares",
       "TranslatedText": "Показывать товары"
     },
+    "h77aca1e5g43f9g4d07g8211g512f6068554c": {
+      "ReferenceText": "Show equipment with runes",
+      "TranslatedText": "Показывать предметы с рунами"
+    },
     "hd5a53bd8gdcaag4280ga76dg905f40bde45e": {
       "ReferenceText": "Show learned skills",
       "TranslatedText": "Показывать изученные способности"
@@ -4217,6 +4489,10 @@
     "h1110db28g66a0g4f73gb67fgdc8d32c3af40": {
       "ReferenceText": "Warning: can be very slow!",
       "TranslatedText": "Такой поиск может быть очень медленным!"
+    },
+    "h4775df81g8017g414egb49cg6821af6ceb62": {
+      "ReferenceText": "You've petted the Epipe %d times!",
+      "TranslatedText": "Вы погладили Epipe %d раз!"
     },
     "h41dc13afg2becg4758g8212g5e71b34df083": {
       "ReferenceText": "Epip Settings",
@@ -4328,11 +4604,11 @@
     },
     "h420215fegeaecg4ccdg9e74gf68ed7bd72b9": {
       "ReferenceText": "If enabled, item tooltips will show a hint if the item has been Masterworked.",
-      "TranslatedText": "Если включено, у предметов после Masterwork будет отображаться соответствующая подсказка."
+      "TranslatedText": "Если включено, у предметов после улучшения (Masterwork) будет отображаться соответствующая подсказка."
     },
     "h5018b6b9g7897g429fg9440gb60d076ace93": {
       "ReferenceText": "Show Masterworked hint",
-      "TranslatedText": "Показывать строку Masterworked"
+      "TranslatedText": "Показывать строку Улучшено (Masterwork)"
     },
     "hb7eede78gae41g4816g8ddeg08502b5e2e77": {
       "ReferenceText": "%s%s free movement remaining",
@@ -4490,11 +4766,11 @@
       "ReferenceText": "If enabled, the health bar when you hover over characters and items will show their treasure table (if relevant) as well as the chance of getting an artifact. For characters, this requires holding the Show Sneak Cones key (shift by default)",
       "TranslatedText": "Если включено, при наведении, под панелью здоровья будет показываться вариант добычи (treasure table) с шансом получения артефакта. Для отображения у персонажей требуется зажать Shift."
     },
-    "h57bd9a78g6f13g42d0gb379g1983838f129d": {
+    "h7cd46932ga606g4d18g99dcg3545b9770930": {
       "ReferenceText": "Impossible Quest Reward",
       "TranslatedText": "Квестовая награда (Impossible)"
     },
-    "h7cd46932ga606g4d18g99dcg3545b9770930": {
+    "h57bd9a78g6f13g42d0gb379g1983838f129d": {
       "ReferenceText": "Impossible Quest Reward",
       "TranslatedText": "Квестовая награда (Impossible)"
     },
@@ -4510,15 +4786,15 @@
       "ReferenceText": "Micro Boss",
       "TranslatedText": "Микро Босс"
     },
+    "h68a2c359g6d13g4c26g8cf9g4e50f2e815e6": {
+      "ReferenceText": "Mini Boss",
+      "TranslatedText": "Мини Босс"
+    },
     "hace7c5feg45c7g4d47ga27cg3d18d2597ffc": {
       "ReferenceText": "Mini Boss",
       "TranslatedText": "Мини Босс"
     },
     "h3a8d17fdg5b5fg4014g87f2g1d110bb7a4f2": {
-      "ReferenceText": "Mini Boss",
-      "TranslatedText": "Мини Босс"
-    },
-    "h68a2c359g6d13g4c26g8cf9g4e50f2e815e6": {
       "ReferenceText": "Mini Boss",
       "TranslatedText": "Мини Босс"
     },
@@ -4553,6 +4829,10 @@
     "h663a33aeg894cg428eg8d9eg799a8bd07386": {
       "ReferenceText": "Are you sure you want to unlearn %s?",
       "TranslatedText": "Вы уверены, что хотите забыть %s?"
+    },
+    "h3ee0c6bage095g44b1g93a3ga464220f42b7": {
+      "ReferenceText": "I cannot unlearn a skill I do not have.",
+      "TranslatedText": "Нельзя забывать такие способности."
     },
     "hcc3ddb27g8770g4d1bg9964gb2387308d99c": {
       "ReferenceText": "I cannot unlearn skills granted by external sources.",
@@ -4684,7 +4964,7 @@
     },
     "h744534d4g7175g4bd6g814fgf6c9272d060a": {
       "ReferenceText": "Save with weapons",
-      "TranslatedText": "Сохранить с оружием"
+      "TranslatedText": "Сохр. с оружием"
     },
     "h0655f2bfgcf50g4f99g9b72ge9d9d83a924e": {
       "ReferenceText": "Revert appearance of unequipped items",
@@ -4762,6 +5042,10 @@
       "ReferenceText": "Vanity allows you customize your equipment's appearance with transmog, custom dyes, and more.<br>Access it by right-clicking any equipped item and selecting \"Vanity...\" from the context menu.",
       "TranslatedText": "Vanity позволяет вам настраивать внешний вид, цвет и прочие визуальные параметры вашей экипировки<br>Для доступа к настройке выберите \"Vanity...\" в контекстном меню предмета (ПКМ)."
     },
+    "h8c8ebf25g7ddcg456fg81f0g004bb0a56d83": {
+      "ReferenceText": "Vanity...",
+      "TranslatedText": "Vanity..."
+    },
     "h63d72701gaa49g421dg972egc75a54e08bb1": {
       "ReferenceText": "Vanity: Copy Appearance",
       "TranslatedText": "Vanity: Скопировать внешний вид"
@@ -4769,6 +5053,14 @@
     "h31bb79b1g9516g4f23g8110g9b6bf75a11ea": {
       "ReferenceText": "You don't have an item equipped in that slot!",
       "TranslatedText": "У вас нет предмета в этом слоте!"
+    },
+    "h30de9767g5383g4b75g979bg01c9c5bf8326": {
+      "ReferenceText": "Highlight unlooted containers/corpses",
+      "TranslatedText": "Подсвечивать не обысканное"
+    },
+    "hbaa04557g2699g4e7bgb81dge499656fef59": {
+      "ReferenceText": "If enabled, containers and corpses that have not yet been looted will show an asterisk in their world tooltips.",
+      "TranslatedText": "Если включено, не обысканные контейнеры и трупы будут отображаться со звездочкой."
     },
     "h0d38d9a9gd416g4815gabc7gf9d8d901d40a": {
       "ReferenceText": "If enabled, light items such as torches, candles and braziers will show world tooltips.",

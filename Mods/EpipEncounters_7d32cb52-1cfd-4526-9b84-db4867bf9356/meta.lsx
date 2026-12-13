@@ -26,7 +26,7 @@
                 <node id="ModuleInfo">
                     <attribute id="Author" value="PinewoodPip" type="30" />
                     <attribute id="CharacterCreationLevelName" value="" type="22" />
-                    <attribute id="Description" value="Epip is a UI and QoL mod that introduces dozens of usability improvements to existing UIs, as well as numerous custom ones to fulfill needs that the vanilla ones cannot." type="30" />
+                    <attribute id="Description" value="Epip is a UI and QoL mod that introduces dozens of usability improvements to existing UIs, adds custom UIs for many new convenient features, and serves as a modding framework to make creating UI &amp; client mods easier." type="30" />
                     <attribute id="DescriptionName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
                     <attribute id="DisplayName" value="" handle="ls::TranslatedStringRepository::s_HandleUnknown" type="28" />
                     <attribute id="Folder" value="EpipEncounters_7d32cb52-1cfd-4526-9b84-db4867bf9356" type="30" />
@@ -41,7 +41,7 @@
                     <attribute id="Tags" value="" type="30" />
                     <attribute id="Type" value="Add-on" type="22" />
                     <attribute id="UUID" value="7d32cb52-1cfd-4526-9b84-db4867bf9356" type="22" />
-                    <attribute id="Version" value="268894213" type="4" />
+                    <attribute id="Version" value="268894214" type="4" />
                     <children>
                         <node id="PublishVersion">
                             <attribute id="Version" value="909321303" type="4" />

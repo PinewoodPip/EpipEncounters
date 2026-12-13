@@ -14,6 +14,26 @@
       "ReferenceText": "Blacklisted Skills",
       "TranslatedText": "Wykluczone Umiejętności"
     },
+    "h4f7b80efgc4b8g43a5g9971gc7014c8c9a2c": {
+      "ReferenceText": "Cancel NPC animations",
+      "TranslatedText": "Przerywaj animacje NPC"
+    },
+    "hbcafdc0cg81b6g4dd9g853fga0b42f636c1c": {
+      "ReferenceText": "Cancel attack animations",
+      "TranslatedText": "Przerywaj animacje ataku"
+    },
+    "h0a1e975egaf04g414cg9be0g559112d5284d": {
+      "ReferenceText": "Cancel skill animations",
+      "TranslatedText": "Przerywaj animacje umiejętności"
+    },
+    "h1c66019dgac33g49f4g8c11gbbfe9d4dbf61": {
+      "ReferenceText": "If enabled, attack animations will be cancelled once all of their hits and projectiles have fired, allowing you to perform consecutive actions quicker.",
+      "TranslatedText": "Jeśli włączone, animacje ataku zostaną przerwane niezwłocznie po wyprowadzeniu wszystkich ciosów lub wystrzeleniu pocisków danego ataku, pozwalając na szybsze wykonywanie kolejnych akcji"
+    },
+    "h012184d6g4d40g4ad7g890bg5f9bad080a77": {
+      "ReferenceText": "If enabled, skill and attack animations of NPCs will be cancelled after their effects execute.",
+      "TranslatedText": "Jeśli włączone, animacje ataków i umiejętności NPC zostaną przerwane niezwłocznie po wykonaniu ich efektów"
+    },
     "h8277c4cdg8990g406fga0b5gef3f0d386620": {
       "ReferenceText": "If enabled, the animation for picking up items through their world tooltip will be cancelled, allowing multiple items to be picked up faster.",
       "TranslatedText": "Jeśli włączone, animacja podnoszenia przedmiotów za pomocą ich etykiet będzie przerwana, pozwalając na podnoszenie wielu przedmiotów szybciej."
@@ -25,14 +45,6 @@
     "hf832b7ceg2e16g454dg8b5cg2ac87a0f7681": {
       "ReferenceText": "Speed up world tooltip item pick-ups",
       "TranslatedText": "Przyspieszenie podnoszenia przedmiotów za pomocą etykiet"
-    },
-    "hb98d5bd4g800cg4d76gb941g7c3c59bd9553": {
-      "ReferenceText": "Show B/H",
-      "TranslatedText": "Pokaż B/H"
-    },
-    "he085d18bge863g4bf2ga811g562dcc358d76": {
-      "ReferenceText": "Shows B/H amounts over the heads of characters in combat.",
-      "TranslatedText": "Pokazuje ilości B/H nad głowami postaci w walce."
     },
     "ha9ce71a4g7cd4g4099g8017g025c472ef4e6": {
       "ReferenceText": "%d Free Moves Left",
@@ -442,6 +454,10 @@
       "ReferenceText": "You shall not move the Epipe!",
       "TranslatedText": "Nie poruszysz Epipe'a!"
     },
+    "h334fa434gca71g4723g864bg55c79e5f08b4": {
+      "ReferenceText": "Angle Value %s",
+      "TranslatedText": "Wartość Kąta %s"
+    },
     "h54d9066eg87bdg439fg92f9g7027970af6ca": {
       "ReferenceText": "Camera",
       "TranslatedText": "Kamera"
@@ -450,17 +466,25 @@
       "ReferenceText": "Camera Angles",
       "TranslatedText": "Kąty Kamery"
     },
+    "he046b554gc9f0g467dg8496g161c51d24b5f": {
+      "ReferenceText": "Combat Camera",
+      "TranslatedText": "Kamera Walki"
+    },
+    "h8a409ad5gfe18g4736g9f65gfbb6ce1f8513": {
+      "ReferenceText": "Controller Camera",
+      "TranslatedText": "Sterowanie Kamerą podczas używania kontrolera"
+    },
     "hec25a517g9521g47e3g8f74gfa658861a320": {
       "ReferenceText": "Controls the FOV of the camera. Low/high values may cause issues with dynamic shadows.<br>Default is 45.",
       "TranslatedText": "Kontroluje Pole Widzenia (FOV) kamery. Niskie/wysokie wartości mogą tworzyć problemy z dynamicznymi cieniami. <br> Domyślnie: 45."
     },
     "h97ac5f1fg0ae8g490dg9050gb5f8fe4025a4": {
       "ReferenceText": "Controls the maximum distance the camera can zoom out in controller mode.<br>Default is 13.",
-      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się oddalić w trybie kontrolera <br> Domyślnie: 13."
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się oddalić podczas używania kontrolera <br> Domyślnie: 13."
     },
     "h8403161cgb78fg453fg9676gd4c14f3afd29": {
       "ReferenceText": "Controls the maximum distance the camera can zoom out in regular gameplay.<br>Default is 19.",
-      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się oddalić w normalnej rozgrywce.<br> Domyślnie: 19."
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się oddalić podczas normalnej rozgrywki.<br> Domyślnie: 19."
     },
     "h22447dfage02dg4c93gbf2agded54810ce36": {
       "ReferenceText": "Controls the maximum distance the camera can zoom out in tactical view mode.<br>Default is 25.",
@@ -470,6 +494,26 @@
       "ReferenceText": "Controls the maximum distance the camera can zoom out while it is tracking an entity.<br>Default is 17.",
       "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się oddalić w trybie śledzenia obiektu.<br> Domyślnie: 17."
     },
+    "hb0379c8bg24bfg4755ga9b3geb29817de37b": {
+      "ReferenceText": "Controls the minimum distance the camera can zoom in during regular gameplay.<br>Default is 5.5.",
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się przybliżyć podczas normalnej rozgrywki.<br> Domyślnie: 5.5."
+    },
+    "hd804e90bgd821g475eg845bgd5c3e8363394": {
+      "ReferenceText": "Controls the minimum distance the camera can zoom in while it is tracking an entity.<br>Default is 17.",
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się przybliżyć w trybie śledzenia obiektu.<br> Domyślnie: 17."
+    },
+    "he80877b1g380eg4e61g8a4ag66d806352679": {
+      "ReferenceText": "Controls the minimum distance the camera can zoom in while using a controller.<br>Default is 5.5.",
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się przybliżyć podczas używania kontrolera.<br> Domyślnie: 5.5."
+    },
+    "hb5f81ce7g26cfg4e30gb9ddg1ccf51f78fcd": {
+      "ReferenceText": "Controls the minimum distance the camera can zoom in while using the tactical view.<br>Default is 6.",
+      "TranslatedText": "Kontroluje maksymalny dystans na jaki kamera może się przybliżyć w widoku taktycznym.<br> Domyślnie: 6."
+    },
+    "h3b641590gbf77g4000g83b2gbe2ecedb6219": {
+      "ReferenceText": "Customize the camera's angles, zoom distances and behaviour.",
+      "TranslatedText": "Dostosuj kąty, przybliżenie i zachowanie kamery"
+    },
     "h265f89a4g9e80g420egb7adgd27aced5697b": {
       "ReferenceText": "Field of View",
       "TranslatedText": "Pole Widzenia (FOV)"
@@ -477,6 +521,10 @@
     "h804e5cefgef0eg4351gb19cge60e92ca4297": {
       "ReferenceText": "General",
       "TranslatedText": "Ogólne"
+    },
+    "h8dbeb996g3d15g4ac0ga45fg8118abe7961d": {
+      "ReferenceText": "If enabled, the camera zoom will not change during dialogue.",
+      "TranslatedText": "Jeśli włączone, podczas dialogów przybliżenie kamery nie będzie ulegać zmianom"
     },
     "haa0297d1ga978g4be1gb3b4g7295b9451b31": {
       "ReferenceText": "Maximum Distance",
@@ -488,11 +536,35 @@
     },
     "h6270c4d7g0531g453agbae3g2503fb8c3c59": {
       "ReferenceText": "Maximum Distance (locked-on)",
-      "TranslatedText": "Maksymalny Dystans (zablokowany)"
+      "TranslatedText": "Maksymalny Dystans (śledzenie obiektu)"
     },
     "h1ec057edg09a1g413dgaefdgaf7942d579ce": {
       "ReferenceText": "Maximum Distance (tactical view)",
       "TranslatedText": "Maksymalny Dystans (widok taktyczny)"
+    },
+    "h626d2da2g381eg4536g9bd0g56dd32edbe3e": {
+      "ReferenceText": "Minimum Distance",
+      "TranslatedText": "Minimalny Dystans\n"
+    },
+    "h039c29fag6078g4ff6ga239g9fcb8eb798d1": {
+      "ReferenceText": "Minimum Distance (controller mode)",
+      "TranslatedText": "Minimalny Dystans (tryb kontrolera)"
+    },
+    "h042628degf10fg4e96ga61cgb1a0965dc7e4": {
+      "ReferenceText": "Minimum Distance (locked-on)",
+      "TranslatedText": "Minimalny Dystans (śledzenie obiektu)"
+    },
+    "h3a28ae91ge8e5g4b54g9542g0d4cd0671198": {
+      "ReferenceText": "Minimum Distance (tactical view)",
+      "TranslatedText": "Minimalny Dystans (widok taktyczny)"
+    },
+    "h0ea53526g269dg479fgbc83gf068477ed6f6": {
+      "ReferenceText": "Preserve zoom level in dialogues",
+      "TranslatedText": "Zachowaj przybliżenie podczas dialogów"
+    },
+    "h17e23748gdcb0g4555g817bga83ec3f3176d": {
+      "ReferenceText": "Regular Camera",
+      "TranslatedText": "Kamera Standardowa"
     },
     "h3ddc3759g3f70g4ac5g9401g76ced6258d7a": {
       "ReferenceText": "Reset to defaults",
@@ -501,6 +573,34 @@
     "h24797af2gde0ag48cdgb741gec2049e1c631": {
       "ReferenceText": "Restores the angle settings to default values.",
       "TranslatedText": "Przywraca ustawienia kątów do wartości domyślnych."
+    },
+    "h9dae206fg1544g488agbbcdg173edc63773a": {
+      "ReferenceText": "Tactical Camera",
+      "TranslatedText": "Kamera w widoku taktycznym"
+    },
+    "hf1a464a4g4d51g4e6fg9af7g484197b1daf0": {
+      "ReferenceText": "Zoomed In Angle",
+      "TranslatedText": "Kąt Przybliżenia"
+    },
+    "h7af499c7g872ag4c68gaf53g67561291f807": {
+      "ReferenceText": "Zoomed Out Angle",
+      "TranslatedText": "Kąt Oddalenia"
+    },
+    "h782c3c33g9b20g461cg9893g8ec4eb2d36b1": {
+      "ReferenceText": "Message Sound",
+      "TranslatedText": "Dźwięk otrzymania wiadomości"
+    },
+    "hb19e37acgd289g4ba3gb79ega89bab6ff0cc": {
+      "ReferenceText": "Plays a sound effect when a message is received, so as to make it easier to notice.",
+      "TranslatedText": "Odtwarza efekt dźwiękowy po otrzymaniu wiadomości, co ułatwia jej zauważenie"
+    },
+    "hc716b8ecg48f5g4339g97a0g5a67c7beccc8": {
+      "ReferenceText": "Sound 1 (Click)",
+      "TranslatedText": "Dźwięk 1 (Kliknięcie)"
+    },
+    "h49230cc3g7479g4139gb8e7ga5b6977f1149": {
+      "ReferenceText": "Sound 2 (High-pitched click)",
+      "TranslatedText": "Dźwięk 2 (Kliknięcie - wysoki ton)"
     },
     "h1900a04ag7611g4d34g8975g89a0dac84c56": {
       "ReferenceText": "Displays all Epic Encounters Artifacts.",
@@ -548,7 +648,7 @@
     },
     "h254f04a8gbaceg4970g97bdga522f285b929": {
       "ReferenceText": "Show Not Learnt",
-      "TranslatedText": "Pokaż Nie Nauczone"
+      "TranslatedText": "Pokaż Nieznane"
     },
     "ha5ab3810g9aa9g4168g89fdgbfd0ee2c4c01": {
       "ReferenceText": "Shows skills available to players.",
@@ -574,6 +674,10 @@
       "ReferenceText": "Accept",
       "TranslatedText": "Akceptuj"
     },
+    "hc5962b8eg6a3ag40b5ga1a9g2999e964c3e7": {
+      "ReferenceText": "Activate",
+      "TranslatedText": "Aktywuj"
+    },
     "hd6db0ca4g7edag4067g9635g88ad68b24784": {
       "ReferenceText": "Active",
       "TranslatedText": "Aktywny"
@@ -582,9 +686,21 @@
       "ReferenceText": "Adaptation",
       "TranslatedText": "Adaptacja"
     },
+    "h15b66875g9270g44d0gb81fgc45670b22652": {
+      "ReferenceText": "Add",
+      "TranslatedText": "Dodaj"
+    },
     "ha588e93ag94d4g4b21gbd50g4863aea40d21": {
       "ReferenceText": "Aerotheurge",
       "TranslatedText": "Aeroturgia"
+    },
+    "h914a85edg6909g48a2gad96g0a7b8d9dcbe1": {
+      "ReferenceText": "All",
+      "TranslatedText": "Wszystkie"
+    },
+    "h8b906121g47deg4978g81c2g25c628412cbd": {
+      "ReferenceText": "Alphabetic",
+      "TranslatedText": "Alfabetyczny"
     },
     "hff7beb36g46fbg40d9gb13cg2f8680af5b06": {
       "ReferenceText": "Always",
@@ -606,6 +722,10 @@
       "ReferenceText": "Apply",
       "TranslatedText": "Zastosuj"
     },
+    "hd7ccabf3gbf19g4f46gac8bg4614e2589714": {
+      "ReferenceText": "Area of effect",
+      "TranslatedText": "Obszar działania"
+    },
     "hbcd07fa8gaaa1g4571gac0eg8a20d7955224": {
       "ReferenceText": "Armor",
       "TranslatedText": "Pancerz"
@@ -622,9 +742,13 @@
       "ReferenceText": "Artifacts",
       "TranslatedText": "Artefakty"
     },
+    "hab2af494gdd0dg4a3agacc7g7b2f6ed289c5": {
+      "ReferenceText": "Automatic",
+      "TranslatedText": "Automatyczny"
+    },
     "h7f4d1a8egfe38g4a39gb104g57738c21fd93": {
       "ReferenceText": "Axe",
-      "TranslatedText": "Siekiera"
+      "TranslatedText": "Topór"
     },
     "hbe579ebcg3585g4373g8d80g99de57eb1e7a": {
       "ReferenceText": "Back",
@@ -641,6 +765,10 @@
     "hbeff45e1gc8d3g4d5fg86a6g4fb41036410a": {
       "ReferenceText": "Blessed",
       "TranslatedText": "Pobłogosławiony"
+    },
+    "hd2164b0fg76dbg4467ga82fg8a228f145091": {
+      "ReferenceText": "Blue",
+      "TranslatedText": "Niebieski"
     },
     "ha9646fd9ge69fg46d2g9fc2gc9442c28041c": {
       "ReferenceText": "Books",
@@ -670,6 +798,10 @@
       "ReferenceText": "Celestial",
       "TranslatedText": "Niebiański"
     },
+    "h1c31b68dgeff1g46fdgae89gf6c08830320a": {
+      "ReferenceText": "Center",
+      "TranslatedText": "Środek"
+    },
     "h2e29d154g3de9g4a3fga340g6ac1ff21e1b3": {
       "ReferenceText": "Centurion",
       "TranslatedText": "Centurion"
@@ -698,9 +830,21 @@
       "ReferenceText": "Club",
       "TranslatedText": "Maczuga"
     },
+    "h6cb64038ga8abg40a9g9b65g87af6fb35007": {
+      "ReferenceText": "Color",
+      "TranslatedText": "Kolor"
+    },
     "hfc9df4bcgd7deg4e05ga37ag1b739d2a9e2b": {
       "ReferenceText": "Combat",
       "TranslatedText": "Walka"
+    },
+    "h445d3e76g419eg4938g9bceg5802f0fd6514": {
+      "ReferenceText": "Combat Log",
+      "TranslatedText": "Rejestr Walki"
+    },
+    "h8899625eg7ef9g4091g8107g351e2b7f147b": {
+      "ReferenceText": "Compatibility",
+      "TranslatedText": "Zgodność"
     },
     "h1f0e8d31gc83cg47e5gb69ag9f133fc64dcd": {
       "ReferenceText": "Confirm",
@@ -713,6 +857,26 @@
     "h80897d5bg5b2cg4261gbd85gafc7482541fd": {
       "ReferenceText": "Containers",
       "TranslatedText": "Pojemniki"
+    },
+    "hed140640g9989g44adg9ba8ga1c8ee451488": {
+      "ReferenceText": "Copy",
+      "TranslatedText": "Kopiuj"
+    },
+    "hf81df634gd4a9g4822g9d16ga65dad39a7af": {
+      "ReferenceText": "Copy to clipboard",
+      "TranslatedText": "Kopiuj do schowka"
+    },
+    "ha8662402g3ee2g4717g91d3g186a7fdc5cb9": {
+      "ReferenceText": "Corpse",
+      "TranslatedText": "Zwłoki"
+    },
+    "h9bffc6e1geabfg439agaa63g3fe318e38fbd": {
+      "ReferenceText": "Create",
+      "TranslatedText": "Stwórz"
+    },
+    "hbe49b67fg603bg46cag9b49g565949e20b31": {
+      "ReferenceText": "Credits",
+      "TranslatedText": "Twórcy"
     },
     "h304b2c12g06dag4389gaa3bg0f28e9916d32": {
       "ReferenceText": "Critical Chance",
@@ -734,6 +898,18 @@
       "ReferenceText": "Dagger",
       "TranslatedText": "Sztylet"
     },
+    "ha3f8b2c1g4d5eg4a7bgb8c9gf1e2d3c4b5a6": {
+      "ReferenceText": "Damage",
+      "TranslatedText": "Obrażenia"
+    },
+    "h96cff512g4b2dg49bega13bg9f04dbcd72b3": {
+      "ReferenceText": "Date",
+      "TranslatedText": "Data"
+    },
+    "h2f5e4b44gb19fg4cdbgacc2gf8e45809f68a": {
+      "ReferenceText": "Default",
+      "TranslatedText": "Domyślnie"
+    },
     "ha01e7516ga580g4f00ga7f3gd59d23ca38c4": {
       "ReferenceText": "Defiance",
       "TranslatedText": "Sprzeciw"
@@ -745,6 +921,10 @@
     "hd286ded2g4b06g4fedg923cg235ebaa1ae49": {
       "ReferenceText": "Developer",
       "TranslatedText": "Deweloper"
+    },
+    "h3fdf6c58gbfd5g4665g8426g26296acc0e1a": {
+      "ReferenceText": "Dialogue",
+      "TranslatedText": "Rozmowa"
     },
     "hc66b270egc5bcg4bc3gbc2bgdd8278522f62": {
       "ReferenceText": "Disable",
@@ -766,6 +946,10 @@
       "ReferenceText": "Duration",
       "TranslatedText": "Czas trwania"
     },
+    "heb9526cdgd173g429egbd31g82232610b051": {
+      "ReferenceText": "Edit",
+      "TranslatedText": "Edytuj"
+    },
     "h59386967gb899g4f18ga61bg168b8d91f04a": {
       "ReferenceText": "Elementalist",
       "TranslatedText": "Elementalista"
@@ -773,6 +957,10 @@
     "h0e0a45c4g77f2g4bbdga211gdae7cb9176b0": {
       "ReferenceText": "Embodiments",
       "TranslatedText": "Wcielenia"
+    },
+    "h44af81d2gaa26g4767gb863g7933f41b4565": {
+      "ReferenceText": "Empty",
+      "TranslatedText": "Pusty"
     },
     "ha5227515g6663g4386gb3bcga4ffb2043b65": {
       "ReferenceText": "Enable",
@@ -782,9 +970,17 @@
       "ReferenceText": "Enabled",
       "TranslatedText": "Włączone"
     },
+    "h7c901de9gb42ag4a86g9e99gf92635df0998": {
+      "ReferenceText": "Entropy",
+      "TranslatedText": "Entropia"
+    },
     "ha5ce3e75g6795g493bgbd94g5d7779a15deb": {
       "ReferenceText": "Equipment",
       "TranslatedText": "Wyposażenie"
+    },
+    "haa9f4fb6gad49g4288ga0a9ga52d389bc69d": {
+      "ReferenceText": "Examine",
+      "TranslatedText": "Zbadaj"
     },
     "h4b779123g7e18g4655g81e3ga5a0dfcc5d34": {
       "ReferenceText": "Exit",
@@ -818,17 +1014,41 @@
       "ReferenceText": "Gloves",
       "TranslatedText": "Rękawice"
     },
+    "h12213140gf541g443ag82ecgaab544f0502a": {
+      "ReferenceText": "Greed",
+      "TranslatedText": "Zachłanność"
+    },
+    "hf7e4ab5egf7deg4432gb346g217f6a162608": {
+      "ReferenceText": "Green",
+      "TranslatedText": "Zielony"
+    },
     "h7f208716g53a7g4f87ga23eg57dd190a5372": {
       "ReferenceText": "Ground",
       "TranslatedText": "Ziemia"
+    },
+    "h9d1f7a3egc5b2g4e81gb3f6g2a7c4e8d9b1f": {
+      "ReferenceText": "Healing",
+      "TranslatedText": "Leczenie"
+    },
+    "hac470828g9eecg4770g9df8g33c48faa05e6": {
+      "ReferenceText": "Health Bars",
+      "TranslatedText": "Paski Zdrowia"
     },
     "h0212f2a7gcebag4eaag8641g64cfb7bfc0d2": {
       "ReferenceText": "Helmet",
       "TranslatedText": "Hełm"
     },
+    "h43418d76g367bg4462g9128g2e8411de907d": {
+      "ReferenceText": "Help",
+      "TranslatedText": "Pomoc"
+    },
     "h1a45624fgcbe1g48b8g9b4ag23e6f8cebe67": {
       "ReferenceText": "Hidden",
       "TranslatedText": "Ukryte"
+    },
+    "h4b3dde2dge122g40c7gbb6dg585e04dfac8d": {
+      "ReferenceText": "Hide",
+      "TranslatedText": "Ukryj"
     },
     "h3140c19bgec23g4a62g8d4ag9703a6bf89f4": {
       "ReferenceText": "Horns",
@@ -854,6 +1074,10 @@
       "ReferenceText": "Info",
       "TranslatedText": "Info"
     },
+    "h32aa040fg9eecg4437gaa33g8b89393ed91a": {
+      "ReferenceText": "Ingredients",
+      "TranslatedText": "Składniki"
+    },
     "haf50e434g26ecg44b2ga0a4gf24ec486c7e5": {
       "ReferenceText": "Interact",
       "TranslatedText": "Interakcja"
@@ -862,9 +1086,17 @@
       "ReferenceText": "Inventory",
       "TranslatedText": "Ekwipunek"
     },
+    "h35dfd330gc074g4e79g8243g8ed2e6952b03": {
+      "ReferenceText": "Item",
+      "TranslatedText": "Przedmiot"
+    },
     "h543a5832g1c08g4c3eg9e21g9ee1414c9941": {
       "ReferenceText": "Item Slot",
       "TranslatedText": "Slot Przedmiotu"
+    },
+    "he903ca90ga133g427dgaec0g67aa6bba06fc": {
+      "ReferenceText": "Items",
+      "TranslatedText": "Przedmioty"
     },
     "hf791f6e7g31cdg4e84gb349g383ad5b4409c": {
       "ReferenceText": "Jewelry",
@@ -873,6 +1105,14 @@
     "h64beeb05g019ag4a0agb151g974864cc5625": {
       "ReferenceText": "Journal",
       "TranslatedText": "Dziennik "
+    },
+    "h65a3a042g1e2eg4d6eg9e9fg31c908c1efe9": {
+      "ReferenceText": "Keybind",
+      "TranslatedText": "Klawisz"
+    },
+    "hc49c127cge8a7g426dga569g09c5fb0e92f7": {
+      "ReferenceText": "Keybind: %s",
+      "TranslatedText": "Klawisz: %s"
     },
     "hebad38dcg58c3g4a03gb44eg02833543ba38": {
       "ReferenceText": "Keybinds",
@@ -918,9 +1158,25 @@
       "ReferenceText": "Level %d-%d",
       "TranslatedText": "Poziom %d-%d"
     },
+    "h4e8c6b2dga9f1g4735g8c2egb4d7f1e3a5c8": {
+      "ReferenceText": "Lifesteal",
+      "TranslatedText": "Wykradanie życia"
+    },
+    "hdeeae4bcgd104g4beagbf88g052d13e28756": {
+      "ReferenceText": "Load",
+      "TranslatedText": "Wczytaj"
+    },
     "hb2c6a1a0gbac4g45e2gb2dcg12010a8fa2c8": {
       "ReferenceText": "Mace",
       "TranslatedText": "Buzdygan"
+    },
+    "hca66322agafb6g4525g8bcfg694d1565c57e": {
+      "ReferenceText": "Magical",
+      "TranslatedText": "Magiczny"
+    },
+    "he34c158cg6a25g471fg8866g8d9b9583d78e": {
+      "ReferenceText": "Mainhand",
+      "TranslatedText": "Główna ręka"
     },
     "h1b456c73gd007g49acgab1eg66475ca108d2": {
       "ReferenceText": "Masterworked",
@@ -929,6 +1185,10 @@
     "h6ac3a705g41f6g43d9g9d45ge53900932b94": {
       "ReferenceText": "Meditate",
       "TranslatedText": "Medytacja"
+    },
+    "h336ff240ga7a7g46b9g97e3g8a671d9206b3": {
+      "ReferenceText": "Minimap",
+      "TranslatedText": "Minimapa"
     },
     "h20175646g1124g48cag88ceg0b909cd717cd": {
       "ReferenceText": "Misc.",
@@ -941,6 +1201,10 @@
     "h1e8ef1aeg06dag4d82gba3bg7e4cfd31f36f": {
       "ReferenceText": "Modifier",
       "TranslatedText": "Modyfikator"
+    },
+    "h44116ad8g6ba7g40c5g86cfgde2042d5bc58": {
+      "ReferenceText": "Name",
+      "TranslatedText": "Nazwa"
     },
     "hb09a2fc1g7ad5g4caag8606g936398d62a3b": {
       "ReferenceText": "Necromancer",
@@ -982,9 +1246,25 @@
       "ReferenceText": "Off",
       "TranslatedText": "Wyłączone"
     },
+    "h80e38523g223ag4562g9957g3fafce45a084": {
+      "ReferenceText": "On",
+      "TranslatedText": "Włączone"
+    },
+    "h0e559c51gea17g4f88gaf6dg0a9b53d3a634": {
+      "ReferenceText": "One-handed",
+      "TranslatedText": "Jednoręczna"
+    },
+    "h206d69a7g9033g4ba9gb553g806e279da47b": {
+      "ReferenceText": "Orange",
+      "TranslatedText": "Pomarańczowy"
+    },
     "hbb33eea8g0ce7g4bbcga719gc5c4e7811d4a": {
       "ReferenceText": "Overhead",
       "TranslatedText": "Nad głową"
+    },
+    "h63ede9d0g0e86g4079ga81eg9ad76eb5c6df": {
+      "ReferenceText": "Paste",
+      "TranslatedText": "Wklej"
     },
     "h4e09e95aga08bg4250g821bg910ba2bef9ca": {
       "ReferenceText": "Paucity",
@@ -1009,6 +1289,10 @@
     "hb6171987gab82g4fdcgbff3gcc635d063926": {
       "ReferenceText": "Presence",
       "TranslatedText": "Obecność "
+    },
+    "h35aae55eg8978g4167gbd48g16d0ef3fbc62": {
+      "ReferenceText": "Preview",
+      "TranslatedText": "Podgląd"
     },
     "h5bf72ea7ge22ag4ccag9c30g88d06bcd9cc6": {
       "ReferenceText": "Previous",
@@ -1038,6 +1322,10 @@
       "ReferenceText": "Radius",
       "TranslatedText": "Promień"
     },
+    "hcb50611fg556ag42f1gac9fgd36826106744": {
+      "ReferenceText": "Random",
+      "TranslatedText": "Losowo"
+    },
     "hce1fce1ega375g4e85g8adcg22da632e1097": {
       "ReferenceText": "Rarity",
       "TranslatedText": "Rzadkość"
@@ -1045,6 +1333,14 @@
     "h8a290a77g93c2g4821g8019gc74551cb306a": {
       "ReferenceText": "Reactions",
       "TranslatedText": "Reakcje"
+    },
+    "h0e272276g80feg4fe8gbc82g620aa85b0cbc": {
+      "ReferenceText": "Red",
+      "TranslatedText": "Czerwony"
+    },
+    "h5c2d8e4agb7f3g4926g8a1dg3f6e9c2b4d5a": {
+      "ReferenceText": "Reflected Damage",
+      "TranslatedText": "Odbite Obrażenia"
     },
     "h974c404ag23a3g4926gbf2fg8d4c881e37ea": {
       "ReferenceText": "Remove",
@@ -1074,6 +1370,10 @@
       "ReferenceText": "Robes",
       "TranslatedText": "Szaty"
     },
+    "h2bd7eaecg00fag4a26g945dga78b431688e0": {
+      "ReferenceText": "Runes",
+      "TranslatedText": "Runy"
+    },
     "he007d2e4gc918g475cgbca9g7edc91ad34ab": {
       "ReferenceText": "SP",
       "TranslatedText": "PŻ"
@@ -1102,9 +1402,21 @@
       "ReferenceText": "Settings",
       "TranslatedText": "Ustawienia"
     },
+    "h0b5cea35gfa34g4c80gab49gdafdf7136ea3": {
+      "ReferenceText": "Shape",
+      "TranslatedText": "Kształt"
+    },
     "h3d0006a6g5449g47fdg91d6g2920c42ea0f3": {
       "ReferenceText": "Shield",
       "TranslatedText": "Tarcza"
+    },
+    "hedfa43d8g9813g4f0cg92b2g012c313568aa": {
+      "ReferenceText": "Size",
+      "TranslatedText": "Rozmiar"
+    },
+    "h81299213g96fcg4c2cg9790g96ac44c22a4b": {
+      "ReferenceText": "Skill",
+      "TranslatedText": "Umiejętność"
     },
     "h4fc7301egc609g4739g9752g7b0fae2e8c5b": {
       "ReferenceText": "Skillbooks",
@@ -1150,13 +1462,33 @@
       "ReferenceText": "Sword",
       "TranslatedText": "Miecz"
     },
+    "h6d0736c9g574bg488eg8027g731140f8af91": {
+      "ReferenceText": "Talents",
+      "TranslatedText": "Talenty"
+    },
+    "hec4f779bg15dcg4daeg9f74g7fd4f9075375": {
+      "ReferenceText": "Tools",
+      "TranslatedText": "Narzędzia"
+    },
     "h921639b1g5656g4eafg9c4dg735bda9ba283": {
       "ReferenceText": "Tooltips",
       "TranslatedText": "Informacje"
     },
+    "hc9fdc733gd227g4b1ega50egabad80fa56c3": {
+      "ReferenceText": "Two-handed",
+      "TranslatedText": "Dwuręczna"
+    },
+    "h3bc14f6dg6448g4fefgb74bgefc5e476a72f": {
+      "ReferenceText": "Two-handed Sword",
+      "TranslatedText": "Miecz Dwuręczny"
+    },
     "h4119cfcegbfc2g4045gbeecgfb1c96de38e2": {
       "ReferenceText": "Type",
       "TranslatedText": "Typ"
+    },
+    "ha7eaf544gfd75g4e8fgba7bg671c0383313e": {
+      "ReferenceText": "Unarmed",
+      "TranslatedText": "Bez broni"
     },
     "h0879c1f1gc016g460egba26gd81e2cca18a2": {
       "ReferenceText": "Unbound",
@@ -1173,6 +1505,10 @@
     "h5c0045dbgbeb9g4be4g8575g16120176d671": {
       "ReferenceText": "Up",
       "TranslatedText": "W górę"
+    },
+    "h344c2ea2g2d80g4a1eg818bgadcc4988a1d6": {
+      "ReferenceText": "Use",
+      "TranslatedText": "Użyj"
     },
     "h6a473ba0g726bg4188g811fgfa83c0b3def2": {
       "ReferenceText": "Vanilla",
@@ -1206,6 +1542,10 @@
       "ReferenceText": "Wand",
       "TranslatedText": "Różdżka"
     },
+    "h0623ae9ag95ddg4034g9313g14ab02fd44a4": {
+      "ReferenceText": "Wand & Shield",
+      "TranslatedText": "Różdżka i Tarcza"
+    },
     "h06dec330gb7d7g49bcg89d5g0c7c6f737147": {
       "ReferenceText": "Warfare",
       "TranslatedText": "Sztuki walki"
@@ -1229,6 +1569,18 @@
     "hc9809692g2710g43e5g9e8ege3bd035472ac": {
       "ReferenceText": "Wither",
       "TranslatedText": "Rozpad"
+    },
+    "he37d0176g8178g468cga11fg746dc1937a81": {
+      "ReferenceText": "Yellow",
+      "TranslatedText": "Żółty"
+    },
+    "hac8aa82cgd83cg4ff7g8d25gc2ada09d8c93": {
+      "ReferenceText": "Zoom in",
+      "TranslatedText": "Przybliżenie"
+    },
+    "h1a702168gb147g47b3gb525g55ab7ca95ce2": {
+      "ReferenceText": "Zoom out",
+      "TranslatedText": "Oddalenie"
     },
     "h5b9e7fc0g6bbcg4781gb9aag95c9189ad110": {
       "ReferenceText": "Debug Cheats",
@@ -1402,9 +1754,17 @@
       "ReferenceText": "Keyboard & Controller UI Navigation",
       "TranslatedText": "Nawigacja UI Klawiatury i Kontrolera"
     },
+    "ha2808031g83f4g48d6g8304gabe840372382": {
+      "ReferenceText": "Miscellaneous QoL",
+      "TranslatedText": "Różne Udogodnienia"
+    },
     "hde49d383g961eg49d6gaa46gcc45ab299aa5": {
       "ReferenceText": "Miscellaneous UI",
       "TranslatedText": "UI Różnorodne"
+    },
+    "h890f714agb2d5g4e07gadacg068f217314eb": {
+      "ReferenceText": "Next Tip",
+      "TranslatedText": "Następna wskazówka"
     },
     "h6ba9c31fgd5d1g4563gb72eg32f83bcb1302": {
       "ReferenceText": "Overheads",
@@ -1422,13 +1782,21 @@
       "ReferenceText": "Save/Load UI",
       "TranslatedText": "Zapisz/Wczytaj UI"
     },
+    "h3b085ee9g7e53g4d41gb55fg7c035b5a44d1": {
+      "ReferenceText": "Settings specific to Epic Encounters 2.",
+      "TranslatedText": "Ustawienia Epic Encounters 2"
+    },
     "h98c83d5fgd30dg41f6g825ag14707c6db182": {
-      "ReferenceText": "Simplified Chinese translation by Ainsky",
+      "ReferenceText": "Simplified Chinese translation by Ainsky & HeiMao",
       "TranslatedText": "Uproszczone Chińskie tłumaczenie od Ainsky"
     },
     "h4a3e28fag3595g4753gb507g4423068aeda8": {
       "ReferenceText": "Some settings may require a reload for changes to apply. You'll be warned when this is the case.",
       "TranslatedText": "Niektóre opcje mogą wymagać ponownego uruchomienia aby zmiany się zatwierdziły."
+    },
+    "h10e67f1agfadcg40d5ga31ag0cbbe61c180b": {
+      "ReferenceText": "Tip of the day",
+      "TranslatedText": "Wskazówka dnia"
     },
     "hd34a81ecg7b8eg4ad6g8fc4gf6310e5ae556": {
       "ReferenceText": "UI Tooltips",
@@ -1686,10 +2054,6 @@
       "ReferenceText": "Item Notifications",
       "TranslatedText": "Powiadomienia Przedmiotów"
     },
-    "h3315b640gf25bg45eag8afbgde0e87cba2f5": {
-      "ReferenceText": "Message Sound",
-      "TranslatedText": "Dźwięk Wiadomości"
-    },
     "h832b19aege182g49acgb536gfa969d7669b3": {
       "ReferenceText": "Multiplies the duration of status overheads.<br><br>Default is 1.",
       "TranslatedText": "Pomnaża czas trwania wyskakującego tekstu statusu.<br> Domyślnie: 1"
@@ -1713,10 +2077,6 @@
     "h7d635871g9febg4ee3gbca9g2cedbf770d1e": {
       "ReferenceText": "Overhead Text Size",
       "TranslatedText": "Rozmiar wyskakującego tekstu"
-    },
-    "hce85d2d7g4957g4a29g8962gb4d42f693e1a": {
-      "ReferenceText": "Plays a sound effect when a message is received, so as to make it easier to notice.",
-      "TranslatedText": "Gra efekt dźwiękowy kiedy wiadomość jest otrzymana, żeby łatwiej zwrócić uwagę"
     },
     "hafbe381ag6da6g4760gb278g1b6c5a36f530": {
       "ReferenceText": "Save/Load Sorting",
@@ -1974,6 +2334,14 @@
       "ReferenceText": "Toggled extra bars visibility on.",
       "TranslatedText": "Wyłączono widoczność dodatkowych pasków"
     },
+    "hb98d5bd4g800cg4d76gb941g7c3c59bd9553": {
+      "ReferenceText": "Show overhead health bars",
+      "TranslatedText": "Pokaż B/H"
+    },
+    "he085d18bge863g4bf2ga811g562dcc358d76": {
+      "ReferenceText": "While held, shows health bars and Battered/Harried amounts over the heads of characters in combat.",
+      "TranslatedText": "Pokazuje ilości B/H nad głowami postaci w walce."
+    },
     "hd15285dag87d6g450cg8f17gd663d87a474e": {
       "ReferenceText": "Chain/Unchain",
       "TranslatedText": "Zwiąż/Rozwiąż"
@@ -2203,7 +2571,7 @@
       "TranslatedText": "<font color='ebc808' size='30'>Wygraweruj</font>"
     },
     "h3a1fa582g7217g4722gbcc5gc835c482d94a": {
-      "ReferenceText": "Carve a name onto the item to signify the special bond between yourself and it.<br><font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">Purely cosmetic.</font>",
+      "ReferenceText": "<p align=\"left\">Carve a name onto the item to signify the special bond between yourself and it. <font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">Purely cosmetic.</font></p>",
       "TranslatedText": "Wygraweruj nazwę na przedmiocie żeby stworzyć specjalna więź między Tobą a Nim.<br><font color=\"a8a8a8\" size=\"21\" face=\"Averia Serif\">Czysto kosmetyczne.</font>"
     },
     "h083f5e98g18e2g4708gae54g82b7697923b0": {
