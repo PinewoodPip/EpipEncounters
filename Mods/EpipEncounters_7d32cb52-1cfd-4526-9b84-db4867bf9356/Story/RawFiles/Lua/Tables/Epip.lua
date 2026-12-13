@@ -298,7 +298,7 @@ if Ext.IsClient() then
         -- Minor optimisation
         if Epip._CachedChristmasState == nil then
             local date = Client.GetDate()
-            Epip._CachedChristmasState = ((date.Month == 12 and date.Day >= 20) or (date.Month == 1 and date.Day <= 2)) -- We consider christmas to run from 20th of December to 2nd of January.
+            Epip._CachedChristmasState = ((date.Month == 12 and date.Day >= 18) or (date.Month == 1 and date.Day <= 2)) -- We consider christmas to run from 18th of December to 2nd of January.
         end
 
         return Epip._CachedChristmasState or Settings.GetSettingValue("Epip_Developer", "DEBUG_AprilFools")
